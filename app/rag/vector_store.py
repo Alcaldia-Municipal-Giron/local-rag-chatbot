@@ -188,29 +188,30 @@ def save_document_with_chunks(
 # Busca los chunks más similares utilizando distancia coseno.
 # ---------------------------------------------------------
 
-def search(query_embedding, top_k=5):
+def search(query_embedding, top_k=5, filenames=None):
     vector = "[" + ",".join(map(str, query_embedding)) + "]"
 
     with get_connection() as connection:
         with connection.cursor() as cursor:
 
-            cursor.execute(
-                """
+            query = """
                 SELECT
-                    id,
-                    chunk_index,
-                    text,
-                    embedding <=> %s::vector AS distance
-                FROM chunks
-                ORDER BY embedding <=> %s::vector
-                LIMIT %s
-                """,
-                (
-                    vector,
-                    vector,
-                    top_k
-                )
-            )
+                    c.id,
+                    c.chunk_index,
+                    c.text,
+                    c.embedding <=> %s::vector AS distance,
+                    d.id AS document_id,
+                    d.filename
+                FROM chunks AS c
+                JOIN documents AS d ON d.id = c.document_id
+            """
+            params = [vector]
+            if filenames:
+                query += " WHERE d.filename = ANY(%s)"
+                params.append(filenames)
+            query += " ORDER BY c.embedding <=> %s::vector LIMIT %s"
+            params.extend((vector, top_k))
+            cursor.execute(query, params)
 
             rows = cursor.fetchall()
 
@@ -219,7 +220,9 @@ def search(query_embedding, top_k=5):
             "id": row[0],
             "chunk_index": row[1],
             "text": row[2],
-            "distance": float(row[3])
+            "distance": float(row[3]),
+            "document_id": row[4],
+            "filename": row[5],
         }
         for row in rows
     ]

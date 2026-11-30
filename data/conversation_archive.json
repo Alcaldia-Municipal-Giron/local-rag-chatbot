@@ -1,406 +1,122 @@
 {
-    "sesion-fifo-prueba-2": [
+    "d1e81d4b-072e-4cc1-b665-3d939a9d5805": [
         {
             "role": "user",
-            "content": "Pregunta 1"
+            "content": "Hola"
         },
         {
             "role": "assistant",
-            "content": "Respuesta 1"
+            "content": "¡Hola! ¿En qué puedo ayudarte?"
+        },
+        {
+            "role": "user",
+            "content": "Quiero cambiar mi contraseña"
+        },
+        {
+            "role": "assistant",
+            "content": "Encontré información relacionada en: Plataforma de GAIA, Plataforma de Kronos. ¿A cuál plataforma o documento te refieres?",
+            "pending_query": "Quiero cambiar mi contraseña"
+        },
+        {
+            "role": "user",
+            "content": "Plataforma de GAIA"
+        },
+        {
+            "role": "assistant",
+            "content": "Los documentos de Plataforma de GAIA explican cómo recuperar una contraseña olvidada. ¿La olvidaste o quieres cambiarla mientras aún puedes iniciar sesión?",
+            "pending_query": "Quiero cambiar mi contraseña Plataforma de GAIA"
         }
     ],
-    "paraBorrarV2": [
+    "dbdd9ea8-95b0-4117-94e8-fd95be6679ed": [
         {
             "role": "user",
-            "content": "¿Qué es GAIA?"
+            "content": "Hola"
         },
         {
             "role": "assistant",
-            "content": "GAIA es el sistema web de la Alcaldía de Girón que permite gestionar digitalmente la información de artistas locales y prestadores de servicios turísticos del municipio. Sustituye el formato físico CT-F.03 por un registro digital, lo que agiliza el proceso, organiza la información y facilita su consulta."
+            "content": "¡Hola! ¿En qué puedo ayudarte?"
         },
         {
             "role": "user",
-            "content": "¿Qué hace el modulo de Estadistica en GAIA?"
+            "content": "Quiero cambiar mi contraseña"
         },
         {
             "role": "assistant",
-            "content": "El módulo Estadística permite al funcionario consultar información estadística generada a partir de los registros disponibles en el sistema. La información se presenta mediante indicadores, gráficos y diferentes categorías de consulta, facilitando la visualización y análisis de los datos registrados."
+            "content": "Encontré información relacionada en: Plataforma de GAIA, Plataforma de Kronos. ¿A cuál plataforma o documento te refieres?",
+            "pending_query": "Quiero cambiar mi contraseña"
+        },
+        {
+            "role": "user",
+            "content": "Kronos"
+        },
+        {
+            "role": "assistant",
+            "content": "Los documentos de Plataforma de Kronos explican cómo recuperar una contraseña olvidada. ¿La olvidaste o quieres cambiarla mientras aún puedes iniciar sesión?",
+            "pending_query": "Quiero cambiar mi contraseña para Kronos"
         }
     ],
-    "sesion-1": [
+    "ff0500eb-a4fe-46df-9b57-d488d6edd51f": [
         {
             "role": "user",
-            "content": "¿Cómo se registran los artistas?"
+            "content": "¿Puedo descargar información en PDF o Excel?"
         },
         {
             "role": "assistant",
-            "content": "Los artistas se registran siguiendo estos pasos:\n\n1. **Autorización para el tratamiento de datos personales**: El sistema presenta un mensaje de autorización donde se explican los términos del tratamiento de datos personales. El usuario debe leer y aceptar esta autorización.\n\n2. **Selección de la opción \"Aceptar y continuar\"**: Una vez aceptada la autorización, el usuario selecciona esta opción para avanzar al formulario de registro.\n\n3. **Formulario de registro de artistas**: El formulario se divide en cuatro secciones:\n   - **Datos personales**: Incluye campos para ingresar nombres, apellidos, tipo y número de documento, correo, celular, departamento, municipio, dirección, barrio o vereda, y una foto de perfil.\n   - **Disciplina**: Permite seleccionar una o varias modalidades artísticas y proporciona información adicional sobre el género o estilo, instrumento, grupo diferencial y tray"
+            "content": "Encontré información relacionada en: Plataforma de Randomix, Plataforma de GAIA. ¿A cuál plataforma o documento te refieres?",
+            "pending_query": "¿Puedo descargar información en PDF o Excel?"
         },
         {
             "role": "user",
-            "content": "¿Cómo se registran los artistas?"
+            "content": "Randomix"
         },
         {
             "role": "assistant",
-            "content": "Los artistas se registran siguiendo estos pasos:\n\n1. **Autorización para el tratamiento de datos personales**: El sistema presenta un mensaje de autorización donde se explican los términos del tratamiento de datos personales. El usuario debe leer y aceptar esta autorización.\n\n2. **Selección de la opción \"Aceptar y continuar\"**: Una vez aceptada la autorización, el usuario selecciona esta opción para avanzar al formulario de registro.\n\n3. **Formulario de registro de artistas**: El formulario se divide en cuatro secciones:\n   - **Datos personales**: Incluye campos para ingresar nombres, apellidos, tipo y número de documento, correo, celular, departamento, municipio, dirección, barrio o vereda, y una foto de perfil.\n   - **Disciplina**: Permite seleccionar una o varias modalidades artísticas y proporciona información adicional sobre el género o estilo, instrumento, grupo diferencial y trayectoria y repertorio.\n   - **Info Adicional**: Permite ingresar detalles sobre la situación laboral y de seguridad social, si tiene una empresa registrada en Cámara de Comercio o RUT, y enlaces a sus redes sociales.\n   - **Cuenta de acceso**: Permite crear un usuario y contraseña para iniciar sesión en el sistema.\n\n4. **Verificación y envío del registro**: El usuario revisa cuidadosamente sus datos y luego selecciona \"Enviar registro\" para completar el proceso. Si encuentra errores, puede seleccionar \"Anterior\" para corregirlos.\n\n5. **Estado del registro**: El registro queda en estado \"Pendiente\" hasta que la Secretaría de Cultura y Turismo lo revise."
+            "content": "Sí, puedes descargar información en PDF o Excel desde Randomix. Los resultados de las operaciones, como los listados de seleccionados y no seleccionados, los archivos comparados y los archivos unidos, se pueden exportar a estos formatos."
         },
         {
             "role": "user",
-            "content": "¿Qué es GAIA?"
+            "content": "No sé utilizar la aplicación, ¿Me puedes explicar como usar la Aleatoriedad?"
         },
         {
             "role": "assistant",
-            "content": "GAIA es el sistema web de la Alcaldía de Girón que permite gestionar digitalmente la información de artistas locales y prestadores de servicios turísticos del municipio. Sustituye el formato físico CT-F.03 por un registro digital, lo que agiliza el proceso, organiza la información y facilita su consulta."
+            "content": "Claro, aquí tienes una guía básica para usar la función de selección aleatoria en Randomix:\n\n1. **Iniciar Sesión**: Primero, asegúrate de que estés logueado en tu cuenta. Si no tienes acceso, comunícate con el soporte.\n\n2. **Acceder a la Opción de Selección Aleatoria**: En la interfaz principal, busca la opción \"Selección Aleatoria\" y haz clic en ella.\n\n3. **Cargar el Archivo**: En el formulario de selección aleatoria, busca la opción para cargar un archivo Excel. Selecciona el archivo que contiene la lista de estudiantes.\n\n4. **Elegir la Hoja**: Si el archivo tiene varias hojas, selecciona la que deseas procesar.\n\n5. **Definir Cantidad de Beneficiarios y Suplentes**: Indica cuántos beneficiarios y suplentes necesitas seleccionar.\n\n6. **Revisar Datos**: Revise que los datos y cantidades sean correctos antes de ejecutar el proceso.\n\n7. **Ejecutar la Selección**: Haz clic en \"Ejecutar\" para que la aplicación genere los resultados.\n\n8. **Ver los Resultados**: Una vez que la selección esté completa, revisa los resultados generados. Puedes descargarlos en formato Excel o PDF.\n\n9. **Consultar la Actividad**: Si necesitas consultar la actividad reciente o el historial de operaciones, puedes hacerlo desde el área administrativa.\n\nSi tienes alguna otra pregunta sobre cómo usar Randomix, no dudes en preguntar."
         },
         {
             "role": "user",
-            "content": "¿Cómo se registran los artistas?"
+            "content": "¿Cómo recupero mi contraseña?"
         },
         {
             "role": "assistant",
-            "content": "Los artistas se registran siguiendo estos pasos:\n\n1. **Autorización para el tratamiento de datos personales**: El sistema presenta un mensaje de autorización donde se explican los términos del tratamiento de datos personales. El usuario debe leer y aceptar esta autorización.\n\n2. **Selección de la opción \"Aceptar y continuar\"**: Una vez aceptada la autorización, el usuario selecciona esta opción para avanzar al formulario de registro.\n\n3. **Formulario de registro de artistas**: El formulario se divide en cuatro secciones:\n   - **Datos personales**: Incluye campos para ingresar nombres, apellidos, tipo y número de documento, correo, celular, departamento, municipio, dirección, barrio o vereda, y una foto de perfil.\n   - **Disciplina**: Permite seleccionar una o varias modalidades artísticas y proporciona información adicional sobre el género o estilo, instrumento, grupo diferencial y trayectoria y repertorio.\n   - **Info Adicional**: Permite ingresar detalles sobre la situación laboral y de seguridad social, si tiene una empresa registrada en Cámara de Comercio o RUT, y enlaces a sus redes sociales.\n   - **Cuenta de acceso**: Permite crear un usuario y contraseña para iniciar sesión en el sistema.\n\n4. **Verificación y envío del registro**: El usuario revisa cuidadosamente sus datos y luego selecciona \"Enviar registro\" para completar el proceso. Si encuentra errores, puede seleccionar \"Anterior\" para corregirlos.\n\n5. **Estado del registro**: El registro queda en estado \"Pendiente\" hasta que la Secretaría de Cultura y Turismo lo revise."
+            "content": "Encontré información relacionada en: Plataforma de GAIA, Plataforma de Kronos. ¿A cuál plataforma o documento te refieres?",
+            "pending_query": "¿Cómo recupero mi contraseña?"
         },
         {
             "role": "user",
-            "content": "¿Cómo se registra un prestador turístico?"
+            "content": "GAIA"
         },
         {
             "role": "assistant",
-            "content": "Para registrar un prestador turístico, sigue estos pasos:\n\n1. **Autorización para el tratamiento de datos personales**: El sistema presenta un mensaje de autorización donde se explican los términos del tratamiento de datos personales. El usuario debe leer y aceptar esta autorización.\n\n2. **Selección de la opción \"Aceptar y continuar\"**: Una vez aceptada la autorización, el usuario selecciona esta opción para avanzar al formulario de registro.\n\n3. **Datos del lugar**: En este apartado se solicita la información básica del sitio turístico o establecimiento, necesaria para identificarlo y facilitar su contacto. Los campos disponibles son:\n   - Nombre: permite ingresar el nombre del sitio turístico o establecimiento.\n   - Dirección: permite registrar la dirección donde se encuentra ubicado.\n   - Teléfono: permite ingresar el número de contacto.\n   - Correo electrónico: permite registrar la dirección de correo electrónico del establecimiento.\n\n4. **Cuenta de acceso**: En este apartado, el usuario debe configurar los datos necesarios para crear su cuenta de acceso, la cual permitirá ingresar posteriormente al sistema y consultar la información asociada al registro del sitio turístico.\n   - Ingresa el correo electrónico y establece una contraseña. Estos datos serán utilizados posteriormente como credenciales para iniciar sesión en la plataforma.\n   - Asegúrate de recordar el correo electrónico y la contraseña registrados, ya que serán necesarios para acceder nuevamente al sistema.\n\n5. **Verificación y envío del registro**: El usuario revisa cuidadosamente sus datos y luego selecciona \"Enviar registro\" para completar el proceso. Si encuentra errores, puede seleccionar \"Anterior\" para corregirlos.\n\n6. **Estado del registro**: El registro queda en estado \"Pendiente\" hasta que la Secretaría de Cultura y Turismo lo revise."
+            "content": "Para recuperar su contraseña en GAIA, siga estos pasos:\n\n1. Inicie sesión en la página de inicio de GAIA.\n2. Haga clic en \"¿Olvidaste tu contraseña?\".\n3. Escriba su correo electrónico asociado a su cuenta y haga clic en \"Enviar enlace de recuperación\".\n4. Verifique su correo electrónico (y la carpeta de Spam, si es necesario). Copie el código que recibió.\n5. Ingrese el código en la página a la que fue redirigido.\n6. Escriba su nueva contraseña (mínimo 8 caracteres) y repita la misma en \"Confirmar contraseña\".\n7. Al ver el mensaje \"Contraseña actualizada\", puede iniciar sesión con su nueva contraseña.\n\nSi necesita más ayuda o tiene alguna otra pregunta, no dude en preguntar."
         },
         {
             "role": "user",
-            "content": "¿Qué información se solicita durante el registro?"
+            "content": "¿Quién aprueba o rechaza?"
         },
         {
             "role": "assistant",
-            "content": "Durante el registro, se solicitan las siguientes informaciones:\n\n1. **Datos personales**: Nombres, apellidos, tipo y número de documento, correo, celular, departamento, municipio, dirección, barrio o vereda, y una foto de perfil.\n\n2. **Disciplina**: Selecciona una o varias modalidades artísticas y proporciona información adicional sobre el género o estilo, instrumento, grupo diferencial y trayectoria y repertorio.\n\n3. **Info Adicional**: Incluye detalles sobre la situación laboral y de seguridad social, si tiene una empresa registrada en Cámara de Comercio o RUT, y enlaces a sus redes sociales.\n\n4. **Cuenta de acceso**: Ingresa el correo electrónico y establece una contraseña. Estos datos serán utilizados posteriormente como credenciales para iniciar sesión en la plataforma.\n\n5. **Fotos del lugar**: Se solicitan hasta 10 fotos adicionales, sin contar la foto principal.\n\n6. **Cuenta de acceso**: Se crea una cuenta de acceso para el usuario y se establece una contraseña.\n\n7. **Verificación y envío del registro**: El usuario revisa cuidadosamente sus datos y luego selecciona \"Enviar registro\" para completar el proceso. Si encuentra errores, puede seleccionar \"Anterior\" para corregirlos."
-        }
-    ],
-    "sesion-avg_respuesta": [
+            "content": "Los solicitantes reciben una notificación por correo con la decisión tomada."
+        },
         {
             "role": "user",
-            "content": "¿Cuántas fotografías puede subir un prestador turístico durante el registro?"
+            "content": "Si esa es la acción de aprobado o rechazado. Pero necesito saber persona o cargo que apruebe o rechace"
         },
         {
             "role": "assistant",
-            "content": "Un prestador turístico puede subir hasta 6 fotografías durante el registro."
+            "content": "Según el contexto proporcionado, no se especifica quién es el responsable de aprobar o rechazar las reservas. El texto solo indica que el solicitante recibe una notificación por correo con la decisión tomada."
         },
         {
             "role": "user",
-            "content": "¿Cómo se registra un nuevo prestador de servicios turísticos?"
-        },
-        {
-            "role": "assistant",
-            "content": "Para registrar un nuevo prestador de servicios turísticos, se debe navegar al Panel de administración y seleccionar la sección Turismo. Luego, se debe hacer clic en \"Nuevo prestador\" para iniciar el registro."
-        },
-        {
-            "role": "user",
-            "content": "¿Cómo se recupera una contraseña?"
-        },
-        {
-            "role": "assistant",
-            "content": "Para recuperar una contraseña, se debe navegar a la pantalla de inicio de sesión y seleccionar la opción \"¿Olvidaste tu contraseña?\". Luego, se debe escribir el correo electrónico asociado a la cuenta y seleccionar \"Enviar código de verificación\". Se recibirá un código de 6 dígitos por correo electrónico, válido por 15 minutos. Se debe escribir el código en el sistema y seleccionar \"Verificar código\". Luego, se debe escribir una nueva contraseña (mínimo 8 caracteres) y confirmarla, y seleccionar \"Guardar nueva contraseña\"."
-        },
-        {
-            "role": "user",
-            "content": "¿Qué requisitos legales necesita un artista para registrarse?"
-        },
-        {
-            "role": "assistant",
-            "content": "No se especifican requisitos legales específicos para registrarse como artista."
-        }
-    ],
-    "sesion-filtro-determinista-relevancia": [
-        {
-            "role": "user",
-            "content": "¿Cuál es la capital de Colombia?"
-        },
-        {
-            "role": "assistant",
-            "content": "No encontré información suficiente en los documentos para responder esta pregunta."
-        },
-        {
-            "role": "user",
-            "content": "¿Cuántas fotografías puede subir un prestador turístico?"
-        },
-        {
-            "role": "assistant",
-            "content": "Un prestador turístico puede subir hasta 6 fotografías para complementar la información del sitio turístico."
-        },
-        {
-            "role": "user",
-            "content": "¿Qué requisitos legales necesita un artista para registrarse?"
-        },
-        {
-            "role": "assistant",
-            "content": "No encontré información suficiente en los documentos para responder esta pregunta."
-        },
-        {
-            "role": "user",
-            "content": "¿Capital de España?"
-        },
-        {
-            "role": "assistant",
-            "content": "No encontré información suficiente en los documentos para responder esta pregunta."
-        },
-        {
-            "role": "user",
-            "content": "¿Capital de España?"
-        },
-        {
-            "role": "user",
-            "content": "¿Capital de España?"
-        },
-        {
-            "role": "user",
-            "content": "¿Capital de España?"
-        },
-        {
-            "role": "assistant",
-            "content": "No encontré información suficiente en los documentos para responder esta pregunta."
-        }
-    ],
-    "prueba-Docker-encendido": [
-        {
-            "role": "user",
-            "content": "¿Que es Gaia?"
-        },
-        {
-            "role": "assistant",
-            "content": "Gaia es el sistema web de la Alcaldía de Girón que permite gestionar digitalmente la información de artistas locales y prestadores de servicios turísticos del municipio."
-        },
-        {
-            "role": "user",
-            "content": "¿Cómo se crea un Artista?"
-        },
-        {
-            "role": "user",
-            "content": "¿Cómo se crea un Artista?"
-        },
-        {
-            "role": "user",
-            "content": "¿Cómo se crea un Artista?"
-        },
-        {
-            "role": "user",
-            "content": "¿Cómo se crea un Artista?"
-        },
-        {
-            "role": "assistant",
-            "content": "Para crear un Artista, sigue estos pasos:\n\n1. Inicia sesión en el Panel de Administración.\n2. Navega a la sección de Artistas.\n3. Haz clic en \"Nuevo artista\".\n4. Completa el formulario de registro de Artista.\n5. Acepta la autorización para el tratamiento de datos personales.\n6. Completa los campos de Datos personales, Disciplina, Info Adicional y Cuenta de acceso.\n7. Acepta la autorización para el tratamiento de datos personales.\n8. Haz clic en \"Enviar registro\".\n\nEstos pasos te permitirán registrar un nuevo artista en el sistema."
-        },
-        {
-            "role": "user",
-            "content": "¿Cómo se crea un sitio turístico?"
-        },
-        {
-            "role": "assistant",
-            "content": "Para crear un sitio turístico, sigue estos pasos:\n\n1. Inicia sesión en el Panel de Administración.\n2. Navega a la sección de Turismo.\n3. Haz clic en \"Nuevo sitio turístico\".\n4. Completa el formulario de registro de sitio turístico.\n5. Acepta la autorización para el tratamiento de datos personales.\n6. Completa los campos de Datos del lugar, Fotos del lugar y Cuenta de acceso.\n7. Acepta la autorización para el tratamiento de datos personales.\n8. Haz clic en \"Enviar registro\".\n\nEstos pasos te permitirán registrar un nuevo sitio turístico en el sistema."
-        },
-        {
-            "role": "user",
-            "content": "¿Cómo se cambia la contraseña?"
-        },
-        {
-            "role": "user",
-            "content": "¿Qué hace el modulo de Estadistica en GAIA?"
-        },
-        {
-            "role": "assistant",
-            "content": "Para cambiar la contraseña, sigue estos pasos:\n\n1. Inicia sesión en el Panel de Administración.\n2. Haz clic en \"Mi cuenta\".\n3. En la sección \"Cuenta\", haz clic en \"Cambiar contraseña\".\n4. Ingresa la nueva contraseña y confirma la misma.\n5. Haz clic en \"Guardar cambios\".\n\nEl módulo de Estadística en GAIA permite al funcionario consultar información estadística generada a partir de los registros disponibles en el sistema. La información se presenta mediante indicadores, gráficos y diferentes categorías de consulta, facilitando la visualización y análisis de los datos registrados."
-        },
-        {
-            "role": "user",
-            "content": "¿Qué hace el modulo de Estadistica en GAIA?"
-        },
-        {
-            "role": "assistant",
-            "content": "El módulo de Estadística en GAIA permite al funcionario consultar información estadística generada a partir de los registros disponibles en el sistema. La información se presenta mediante indicadores, gráficos y diferentes categorías de consulta, facilitando la visualización y análisis de los datos registrados."
-        },
-        {
-            "role": "user",
-            "content": "¿Qué hace el modulo de Estadistica en GAIA?"
-        },
-        {
-            "role": "user",
-            "content": "¿Qué hace el modulo de Estadistica en GAIA?"
-        },
-        {
-            "role": "assistant",
-            "content": "El módulo de Estadística en GAIA permite al funcionario consultar información estadística generada a partir de los registros disponibles en el sistema. La información se presenta mediante indicadores, gráficos y diferentes categorías de consulta, facilitando la visualización y análisis de los datos registrados."
-        },
-        {
-            "role": "user",
-            "content": "¿Qué hace el modulo de Estadistica en GAIA?"
-        },
-        {
-            "role": "assistant",
-            "content": "El módulo de Estadística en GAIA permite al funcionario consultar información estadística generada a partir de los registros disponibles en el sistema. La información se presenta mediante indicadores, gráficos y diferentes categorías de consulta, facilitando la visualización y análisis de los datos registrados."
-        }
-    ],
-    "prueba-system-reducido": [
-        {
-            "role": "user",
-            "content": "¿Cómo se registran los artistas?"
-        },
-        {
-            "role": "assistant",
-            "content": "Los artistas se registran siguiendo estos pasos:\n\n1. **Autorización para el tratamiento de datos personales**: El sistema presenta un mensaje de autorización donde se explican los términos del tratamiento de datos personales. El usuario debe leer y aceptar esta autorización.\n\n2. **Datos personales**: Se solicitan los datos personales del artista, incluyendo nombres, apellidos, tipo y número de documento, correo electrónico, celular, departamento, municipio, dirección, barrio o vereda, y una foto de perfil.\n\n3. **Disciplina**: Se selecciona una o varias modalidades artísticas y se proporcionan detalles adicionales según la disciplina elegida.\n\n4. **Info adicional**: Se proporciona información adicional sobre la situación laboral y de seguridad social, así como si el artista tiene una empresa y si está registrada en la Cámara de Comercio o tiene RUT.\n\n5. **Cuenta de acceso**: Se crea una cuenta de acceso con el correo electrónico proporcionado y se establece una contraseña.\n\n6. **Enviar registro**: Una vez completados todos los campos, se selecciona \"Enviar registro\" para completar el proceso de registro.\n\n7. **Revisión**: El registro queda en estado \"Pendiente\" hasta que la Secretaría de Cultura y Turismo lo revise.\n\n8. **Revisar registros pendientes**: Si el artista edita su información y necesita revisión, se muestra un aviso con la cantidad de registros pendientes de revisar y se puede revisar estos registros.\n\n9. **Filtrar registros**: Los registros se pueden filtrar por nombre, identificación, número de registro, RNT, estado y actividad.\n\n10. **Crear un nuevo registro**: Se puede crear un nuevo registro de artista o prestador de servicios turísticos utilizando el botón \"Nuevo artista\" o \"Nuevo prestador\""
-        },
-        {
-            "role": "user",
-            "content": "¿Cómo se cambia la contraseña?"
-        },
-        {
-            "role": "assistant",
-            "content": "Para cambiar la contraseña, sigue estos pasos:\n\n1. **Iniciar sesión**: Primero, inicia sesión en el sistema utilizando tu correo electrónico y contraseña.\n\n2. **Ir a la sección de perfil**: Una vez que estés logueado, selecciona \"Mi Perfil\" en el menú de navegación.\n\n3. **Acceder a la sección de cambio de contraseña**: En el menú de la izquierda, selecciona \"Cambiar contraseña\".\n\n4. **Escribir la nueva contraseña**: En el campo \"Nueva contraseña\", ingresa tu nueva contraseña. Asegúrate de que cumpla con los requisitos mínimos (mínimo de 8 caracteres).\n\n5. **Confirmar la nueva contraseña**: En el campo \"Confirmar contraseña\", vuelve a escribir la nueva contraseña para asegurarte de que estás escribiendo correctamente.\n\n6. **Guardar cambios**: Haz clic en el botón \"Guardar cambios\" para confirmar la nueva contraseña.\n\n7. **Verificar la actualización**: Una vez que hayas guardado los cambios, el sistema mostrará un mensaje de confirmación indicando que la contraseña se ha actualizado correctamente.\n\n8. **Iniciar sesión con la nueva contraseña**: Ahora puedes iniciar sesión con tu nuevo correo electrónico y contraseña.\n\nSi tienes problemas para cambiar la contraseña, puedes contactar a la Secretaría de Cultura y Turismo para obtener asistencia."
-        },
-        {
-            "role": "user",
-            "content": "¿Cómo se cambia la contraseña?"
-        },
-        {
-            "role": "assistant",
-            "content": "Para cambiar la contraseña, sigue estos pasos:\n\n1. **Iniciar sesión**: Primero, inicia sesión en el sistema utilizando tu correo electrónico y contraseña.\n\n2. **Ir a la sección de perfil**: Una vez que estés logueado, selecciona \"Mi Perfil\" en el menú de navegación.\n\n3. **Acceder a la sección de cambio de contraseña**: En el menú de la izquierda, selecciona \"Cambiar contraseña\".\n\n4. **Escribir la nueva contraseña**: En el campo \"Nueva contraseña\", ingresa tu nueva contraseña. Asegúrate de que cumpla con los requisitos mínimos (mínimo de 8 caracteres).\n\n5. **Confirmar la nueva contraseña**: En el campo \"Confirmar contraseña\", vuelve a escribir la nueva contraseña para asegurarte de que estás escribiendo correctamente.\n\n6. **Guardar cambios**: Haz clic en el botón \"Guardar cambios\" para confirmar la nueva contraseña.\n\n7. **Verificar la actualización**: Una vez que hayas guardado los cambios, el sistema mostrará un mensaje de confirmación indicando que la contraseña se ha actualizado correctamente.\n\n8. **Iniciar sesión con la nueva contraseña**: Ahora puedes iniciar sesión con tu nuevo correo electrónico y contraseña.\n\nSi tienes problemas para cambiar la contraseña, puedes contactar a la Secretaría de Cultura y Turismo para obtener asistencia."
-        },
-        {
-            "role": "user",
-            "content": "¿Cómo se cambia la contraseña?"
-        },
-        {
-            "role": "assistant",
-            "content": "Para cambiar la contraseña, sigue estos pasos:\n\n1. **Iniciar sesión**: Primero, inicia sesión en el sistema utilizando tu correo electrónico y contraseña.\n\n2. **Ir a la sección de perfil**: Una vez que estés logueado, selecciona \"Mi Perfil\" en el menú de navegación.\n\n3. **Acceder a la sección de cambio de contraseña**: En el menú de la izquierda, selecciona \"Cambiar contraseña\".\n\n4. **Escribir la nueva contraseña**: En el campo \"Nueva contraseña\", ingresa tu nueva contraseña. Asegúrate de que cumpla con los requisitos mínimos (mínimo de 8 caracteres).\n\n5. **Confirmar la nueva contraseña**: En el campo \"Confirmar contraseña\", vuelve a escribir la nueva contraseña para asegurarte de que estás escribiendo correctamente.\n\n6. **Guardar cambios**: Haz clic en el botón \"Guardar cambios\" para confirmar la nueva contraseña.\n\n7. **Verificar la actualización**: Una vez que hayas guardado los cambios, el sistema mostrará un mensaje de confirmación indicando que la contraseña se ha actualizado correctamente.\n\n8. **Iniciar sesión con la nueva contraseña**: Ahora puedes iniciar sesión con tu nuevo correo electrónico y contraseña.\n\nSi tienes problemas para cambiar la contraseña, puedes contactar a la Secretaría de Cultura y Turismo para obtener asistencia."
-        },
-        {
-            "role": "user",
-            "content": "¿Cómo se cambia la contraseña?"
-        },
-        {
-            "role": "assistant",
-            "content": "Para cambiar la contraseña, sigue estos pasos:\n\n1. **Iniciar sesión**: Primero, inicia sesión en el sistema utilizando tu correo electrónico y contraseña.\n\n2. **Ir a la sección de perfil**: Una vez que estés logueado, selecciona \"Mi Perfil\" en el menú de navegación.\n\n3. **Acceder a la sección de cambio de contraseña**: En el menú de la izquierda, selecciona \"Cambiar contraseña\".\n\n4. **Escribir la nueva contraseña**: En el campo \"Nueva contraseña\", ingresa tu nueva contraseña. Asegúrate de que cumpla con los requisitos mínimos (mínimo de 8 caracteres).\n\n5. **Confirmar la nueva contraseña**: En el campo \"Confirmar contraseña\", vuelve a escribir la nueva contraseña para asegurarte de que estás escribiendo correctamente.\n\n6. **Guardar cambios**: Haz clic en el botón \"Guardar cambios\" para confirmar la nueva contraseña.\n\n7. **Verificar la actualización**: Una vez que hayas guardado los cambios, el sistema mostrará un mensaje de confirmación indicando que la contraseña se ha actualizado correctamente.\n\n8. **Iniciar sesión con la nueva contraseña**: Ahora puedes iniciar sesión con tu nuevo correo electrónico y contraseña.\n\nSi tienes problemas para cambiar la contraseña, puedes contactar a la Secretaría de Cultura y Turismo para obtener asistencia."
-        }
-    ],
-    "558077d6-ea77-4fed-980a-67c14faa10b6": [
-        {
-            "role": "user",
-            "content": "¿Qué hace el módulo de Estadística en GAIA?"
-        },
-        {
-            "role": "assistant",
-            "content": "El módulo de Estadística en GAIA permite al funcionario consultar información estadística generada a partir de los registros disponibles en el sistema. La información se presenta mediante indicadores, gráficos y diferentes categorías de consulta, facilitando la visualización y análisis de los datos registrados."
-        },
-        {
-            "role": "user",
-            "content": "¿Cuántos módulos tiene la GAIA?"
-        },
-        {
-            "role": "assistant",
-            "content": "No encontré información suficiente en los documentos para responder esta pregunta."
-        },
-        {
-            "role": "user",
-            "content": "¿Qué es GAIA?"
-        },
-        {
-            "role": "assistant",
-            "content": "GAIA es el sistema web de la Alcaldía de Girón que permite gestionar digitalmente la información de artistas locales y prestadores de servicios turísticos del municipio."
-        },
-        {
-            "role": "user",
-            "content": "¿Cuál es la capital de Francia?"
-        },
-        {
-            "role": "assistant",
-            "content": "No encontré información suficiente en los documentos para responder esta pregunta."
-        }
-    ],
-    "prueba-saludo": [
-        {
-            "role": "user",
-            "content": "Hola, ¿cómo estás?"
-        },
-        {
-            "role": "assistant",
-            "content": "No encontré información suficiente en los documentos para responder esta pregunta."
-        },
-        {
-            "role": "user",
-            "content": "Hola, ¿cómo estás?"
-        },
-        {
-            "role": "assistant",
-            "content": "No encontré información suficiente en los documentos para responder esta pregunta."
-        },
-        {
-            "role": "user",
-            "content": "¿Qué es GAIA?"
-        },
-        {
-            "role": "assistant",
-            "content": "GAIA es el sistema web de la Alcaldía de Girón que permite gestionar digitalmente la información de artistas locales y prestadores de servicios turísticos del municipio."
-        },
-        {
-            "role": "user",
-            "content": "¿Qué es GAIA?"
-        },
-        {
-            "role": "assistant",
-            "content": "GAIA es el sistema web de la Alcaldía de Girón que permite gestionar digitalmente la información de artistas locales y prestadores de servicios turísticos del municipio."
-        }
-    ],
-    "588822e4-694d-4731-863f-314b6d5d1c26": [
-        {
-            "role": "user",
-            "content": "Hola, tengo una pregunta"
-        },
-        {
-            "role": "assistant",
-            "content": "Hola! ¿En qué puedo ayudarte hoy?"
-        },
-        {
-            "role": "user",
-            "content": "Perfecto, me puedes decir ¿Qué es GAIA?"
-        },
-        {
-            "role": "assistant",
-            "content": "GAIA es el sistema web de la Alcaldía de Girón que permite gestionar digitalmente la información de artistas locales y prestadores de servicios turísticos del municipio."
-        },
-        {
-            "role": "user",
-            "content": "Muchas gracias por tu ayuda, hasta luego"
-        },
-        {
-            "role": "assistant",
-            "content": "No encontré información suficiente en los documentos para responder esta pregunta."
-        },
-        {
-            "role": "user",
-            "content": "Muchas gracias por tu ayuda, hasta luego"
-        },
-        {
-            "role": "assistant",
-            "content": "¡Con mucho gusto! ¡Hasta luego, aquí estaré si me necesitas!"
-        },
-        {
-            "role": "user",
-            "content": "Gracias, ¿cómo me registro como artista?"
-        },
-        {
-            "role": "assistant",
-            "content": "Para registrarte como artista, sigue estos pasos:\n\n1. Accede a la página web de la Secretaría de Cultura y Turismo.\n2. Busca la opción de \"Registrarme\" o \"Crear Cuenta\".\n3. Completa el formulario de registro con tus datos personales, incluyendo tu nombre, apellidos, tipo y número de documento, correo electrónico, celular, departamento, municipio, dirección, barrio o vereda, y una foto de perfil.\n4. Selecciona la opción \"Artista\" en el menú de registro.\n5. Completa la sección de \"Disciplina\" y selecciona las modalidades artísticas que perteneces. Si necesitas, puedes agregar más modalidades.\n6. Completa la sección de \"Info adicional\" con tu situación laboral y de seguridad social, si tienes una empresa, puedes indicar si está registrada en Cámara de Comercio o si tiene RUT. También puedes agregar enlaces a tus redes sociales o plataformas.\n7. Crea una cuenta de acceso con un correo electrónico y una contraseña de mínimo 8 caracteres.\n8. Finalmente, revisa tu información y selecciona \"Enviar registro\".\n\nRecuerda que el registro queda en estado \"Pendiente\" hasta que la Secretaría de Cultura y Turismo lo revise."
-        },
-        {
-            "role": "user",
-            "content": "Te lo agradezco, hasta luego"
-        },
-        {
-            "role": "assistant",
-            "content": "¡Con mucho gusto! ¡Hasta luego, aquí estaré si me necesitas!"
-        },
-        {
-            "role": "user",
-            "content": "Te lo agradezco"
+            "content": "Gracias"
         },
         {
             "role": "assistant",
@@ -408,179 +124,27 @@
         },
         {
             "role": "user",
-            "content": "Me tengo que ir"
+            "content": "Mi reserva ya fue aprobada y no puedo ir. ¿La puedo cancelar yo mismo?"
         },
         {
             "role": "assistant",
-            "content": "No encontré información suficiente en los documentos para responder esta pregunta."
+            "content": "No, no puedes cancelar tu reserva directamente. Solo el administrador puede hacerlo o aplazarla. Una vez que una reserva ya fue aprobada, el solicitante ya no puede hacerlo directamente."
         },
         {
             "role": "user",
-            "content": "Muchas gracias, ya me tengo que ir."
+            "content": "¿Cual es la capital de España?"
         },
         {
             "role": "assistant",
-            "content": "No encontré información suficiente en los documentos para responder esta pregunta."
-        }
-    ],
-    "32dcd43f-2277-4ed6-be1e-5ebf3574fd9f": [
+            "content": "Para orientarte mejor, dime a qué plataforma o documento te refieres y qué necesitas saber o hacer."
+        },
         {
             "role": "user",
-            "content": "Hola, ¿Cómo te va?"
+            "content": "¿Cuál es la capital de Colombia?"
         },
         {
             "role": "assistant",
-            "content": "¡Hola! ¿En qué puedo ayudarte?"
-        },
-        {
-            "role": "user",
-            "content": "Muchas gracias, ya me tengo que ir."
-        },
-        {
-            "role": "assistant",
-            "content": "¡Con mucho gusto! ¡Hasta luego, aquí estaré si me necesitas!"
-        },
-        {
-            "role": "user",
-            "content": "¿Qué es GAIA?"
-        },
-        {
-            "role": "assistant",
-            "content": "GAIA es el sistema web de la Alcaldía de Girón que permite gestionar digitalmente la información de artistas locales y prestadores de servicios turísticos del municipio."
-        },
-        {
-            "role": "user",
-            "content": "¿Cómo me registro como artista?"
-        },
-        {
-            "role": "assistant",
-            "content": "Para registrarte como artista en GAIA, sigue estos pasos:\n\n1. **Accede a GAIA**: Visita el sitio web oficial de la Alcaldía de Girón.\n\n2. **Haz clic en \"Registrarme\"**: En la parte superior de la página, busca el enlace \"Registrarme\" y haz clic en él.\n\n3. **Elegir el tipo de registro**: En el formulario de registro, selecciona \"Artista\" en el campo \"Elegir el tipo de registro\".\n\n4. **Completa los datos personales**: Completa los campos de datos personales, incluyendo tu nombre, apellidos, tipo y número de documento, correo electrónico, celular, departamento, municipio, dirección, barrio o vereda, y una foto de perfil.\n\n5. **Selecciona tu disciplina**: Elige una o varias modalidades artísticas que perteneces, y si es necesario, selecciona el género o estilo y el instrumento.\n\n6. **Completa la información adicional**: Añade tu situación laboral y de seguridad social, si tienes una empresa, y los enlaces a tus redes sociales o plataformas.\n\n7. **Crea una cuenta de acceso**: Ingresa un correo electrónico y crea una contraseña de mínimo 8 caracteres.\n\n8. **Envía el registro**: Una vez completado el formulario, haz clic en \"Enviar registro\".\n\n9. **Verifica tu registro**: La Secretaría de Cultura y Turismo revisará tu registro y te confirmará si está pendiente o si ya está completado.\n\nRecuerda que el registro queda en estado \"Pendiente\" hasta que la Secretaría de Cultura y Turismo lo revise."
-        }
-    ],
-    "adce4d1c-b83f-445f-986a-d3e945dbbd56": [
-        {
-            "role": "user",
-            "content": "¿Puedo cambiar mi correo electrónico?"
-        },
-        {
-            "role": "assistant",
-            "content": "No, desde el formulario de edición no se pueden modificar. Debes contactar a la Secretaría de Cultura y Turismo."
-        },
-        {
-            "role": "user",
-            "content": "Chao, pero antes dime cómo cambio mi correo"
-        },
-        {
-            "role": "assistant",
-            "content": "Lo siento, pero no puedo ayudarte con eso."
-        }
-    ],
-    "prueba-fast-api-stream": [
-        {
-            "role": "user",
-            "content": "Hola, ¿Cómo estás?"
-        },
-        {
-            "role": "assistant",
-            "content": "¡Hola! ¿En qué puedo ayudarte?"
-        },
-        {
-            "role": "user",
-            "content": "Hola, ¿Cómo estás?"
-        },
-        {
-            "role": "assistant",
-            "content": "¡Hola! ¿En qué puedo ayudarte?"
-        },
-        {
-            "role": "user",
-            "content": "¿Qué es GAIA?"
-        },
-        {
-            "role": "assistant",
-            "content": "GAIA es el sistema web de la Alcaldía de Girón que permite gestionar digitalmente la información de artistas locales y prestadores de servicios turísticos del municipio."
-        },
-        {
-            "role": "user",
-            "content": "¿Cómo se registra un artista?"
-        },
-        {
-            "role": "assistant",
-            "content": "Para registrarse como Artista, sigue estos pasos:\n\n1. Marca la casilla \"He leído y acepto la autorización de tratamiento de datos personales\" y selecciona \"Aceptar y continuar\".\n2. Elige \"Artista\" en el menú de registro.\n3. Completa los datos personales, disciplina y información adicional.\n4. Crea una cuenta de acceso con un correo y contraseña.\n5. Finalmente, selecciona \"Enviar registro\" para completar el proceso."
-        }
-    ],
-    "auditoria-gaia-20261015": [
-        {
-            "role": "user",
-            "content": "¿Qué es el sistema GAIA?"
-        },
-        {
-            "role": "assistant",
-            "content": "El sistema GAIA es el sistema web de la Alcaldía de Girón que permite gestionar digitalmente la información de artistas locales y prestadores de servicios turísticos del municipio."
-        }
-    ],
-    "9d1d60a1-07d2-4b7e-9c0f-5d33ae7cf54e": [
-        {
-            "role": "user",
-            "content": "Hola, ¿Cómo estás?"
-        },
-        {
-            "role": "assistant",
-            "content": "¡Hola! ¿En qué puedo ayudarte?"
-        },
-        {
-            "role": "user",
-            "content": "Necesito saber, ¿Cómo se reserva una sala?"
-        },
-        {
-            "role": "user",
-            "content": "Necesito saber, ¿Cómo se reserva una sala?"
-        },
-        {
-            "role": "assistant",
-            "content": "Lo siento, pero no tengo información específica sobre cómo se reserva una sala en el contexto proporcionado. El texto no menciona ningún sistema de reserva o proceso para hacerlo. Si necesitas más detalles sobre eso, podrías proporcionar más contexto o preguntas específicas."
-        }
-    ],
-    "9f4e5d3d-4bf2-4468-b8aa-7ec30592b928": [
-        {
-            "role": "user",
-            "content": "¿Cómo se registra un artista en GAIA?"
-        },
-        {
-            "role": "assistant",
-            "content": "Un artista en GAIA se registra siguiendo estos pasos:\n\n1. Accede a la plataforma Gaia en el siguiente enlace: https://appx.giron-santander.gov.co/artistas/\n\n2. En la esquina superior derecha, haz clic en \"Iniciar sesión\".\n\n3. Selecciona la opción \"Artista\".\n\n4. En la página de inicio, haz clic en el botón \"Registrarse\".\n\n5. Lee y acepta la autorización de tratamiento de datos personales.\n\n6. Completa el formulario de registro con tus datos personales y la información de tu artista.\n\n7. Selecciona las modalidades artísticas que practicas.\n\n8. Sube una fotografía de perfil.\n\n9. Haz clic en \"Enviar registro\".\n\n10. Tu registro se enviará y quedará en estado \"Pendiente\" de aprobación.\n\n11. Recibirás un correo electrónico con un enlace para verificar tu registro.\n\n12. Haz clic en el enlace y sigue las instrucciones para completar el proceso de verificación.\n\n13. Una vez aprobado, podrás acceder a tu panel administrativo y gestionar tus registros."
-        },
-        {
-            "role": "user",
-            "content": "¿Qué datos personales debe proporcionar un artista durante el registro?"
-        },
-        {
-            "role": "assistant",
-            "content": "Un artista debe proporcionar los siguientes datos personales durante el registro en GAIA:\n\n1. Nombres y apellidos\n2. Tipo y número de documento (Cédula de ciudadanía, Tarjeta de identidad, Cédula de extranjería, Pasaporte, Registro civil, NIT, Permiso especial de permanencia)\n3. Número de documento (corresponde al tipo de documento seleccionado)\n4. Correo electrónico\n5. Celular\n6. Departamento\n7. Municipio de residencia\n8. Dirección\n9. Barrio / Vereda\n10. Foto de perfil (tipo documento de identidad o fotografía reciente)\n\nAdemás, el artista debe seleccionar las modalidades artísticas que practica y proporcionar información adicional sobre su situación laboral y de seguridad social, si tiene una empresa, y los enlaces a sus redes sociales o plataformas."
-        },
-        {
-            "role": "user",
-            "content": "¿Cómo se registra un prestador de servicios turísticos?"
-        },
-        {
-            "role": "assistant",
-            "content": "Un prestador de servicios turísticos se registra siguiendo estos pasos:\n\n1. Accede a la plataforma Gaia en el siguiente enlace: https://appx.giron-santander.gov.co/artistas/\n\n2. En la esquina superior derecha, haz clic en \"Iniciar sesión\".\n\n3. Selecciona la opción \"Prestador de servicios turísticos\".\n\n4. En la página de inicio, haz clic en el botón \"Registrarse\".\n\n5. Lee y acepta la autorización de tratamiento de datos personales.\n\n6. Completa el formulario de registro con tus datos personales y la información del prestador de servicios turísticos.\n\n7. Selecciona la opción \"Prestador de servicios turísticos\".\n\n8. Sube una fotografía de perfil.\n\n9. Haz clic en \"Enviar registro\".\n\n10. Tu registro se enviará y quedará en estado \"Pendiente\" de aprobación.\n\n11. Recibirás un correo electrónico con un enlace para verificar tu registro.\n\n12. Haz clic en el enlace y sigue las instrucciones para completar el proceso de verificación.\n\n13. Una vez aprobado, podrás acceder a tu panel administrativo y gestionar tus registros."
-        },
-        {
-            "role": "user",
-            "content": "¿Qué puede hacer un funcionario dentro de GAIA?"
-        },
-        {
-            "role": "assistant",
-            "content": "Un funcionario dentro de GAIA puede realizar las siguientes acciones:\n\n1. Consultar y gestionar los registros de artistas y de prestadores turísticos.\n2. Buscar y filtrar información.\n3. Aprobar, rechazar o revisar registros.\n4. Consultar estadísticas del sistema.\n5. Descargar información en PDF o Excel.\n6. Consultar el directorio público de artistas y sitios turísticos.\n7. Crear una cuenta (registro).\n8. Iniciar sesión.\n9. Recuperar la contraseña.\n10. Cerrar sesión.\n\nEstas son las acciones principales que pueden realizar los funcionarios dentro de GAIA."
-        },
-        {
-            "role": "user",
-            "content": "Quiero cambiar mi contraseña."
-        },
-        {
-            "role": "assistant",
-            "content": "Para cambiar tu contraseña en GAIA, sigue estos pasos:\n\n1. Inicia sesión en la plataforma GAIA.\n\n2. En la esquina superior derecha, haz clic en \"Mi Perfil\".\n\n3. En la página de perfil, haz clic en \"Editar perfil\".\n\n4. En la sección de \"Contraseña\", haz clic en \"Cambiar contraseña\".\n\n5. Ingresa tu nueva contraseña (mínimo 8 caracteres) y confírmala.\n\n6. Haz clic en \"Guardar cambios\".\n\n7. Una vez que la contraseña se haya actualizado correctamente, el sistema mostrará el mensaje \"Contraseña actualizada\".\n\n8. Ahora puedes iniciar sesión con tu nueva contraseña.\n\nRecuerda que la nueva contraseña debe cumplir con los requisitos mínimos de seguridad establecidos en la plataforma GAIA."
+            "content": "Para orientarte mejor, dime a qué plataforma o documento te refieres y qué necesitas saber o hacer."
         }
     ]
 }

@@ -1,4 +1,4 @@
-from fastapi import APIRouter, File, HTTPException, UploadFile
+from fastapi import APIRouter, File, Form, HTTPException, UploadFile
 
 import hashlib
 import json
@@ -145,12 +145,11 @@ def load_metadata():
 
         return {}
 
-    with METADATA_FILE.open(
-        "r",
-        encoding="utf-8"
-    ) as file:
+    contenido = METADATA_FILE.read_text(encoding="utf-8").strip()
+    if not contenido:
+        return {}
 
-        return json.load(file)
+    return json.loads(contenido)
 
 
 # ---------------------------------------------------------
@@ -305,8 +304,16 @@ def get_available_filename(filename):
 
 @router.post("/upload")
 async def upload_document(
-    file: UploadFile = File(...)
+    file: UploadFile = File(...),
+    source_label: str | None = Form(None),
 ):
+    if source_label is not None:
+        source_label = source_label.strip()
+        if len(source_label) > 100:
+            raise HTTPException(
+                status_code=400,
+                detail="El nombre de la plataforma o fuente es demasiado largo.",
+            )
 
     # -----------------------------------------------------
     # 1. Validar extensión.
@@ -447,7 +454,8 @@ async def upload_document(
 
                 "size_bytes": total_size,
 
-                "content_type": file.content_type
+                "content_type": file.content_type,
+                "source_label": source_label or Path(filename).stem.replace("_", " "),
 
             }
 

@@ -76,5 +76,5 @@ def test_chat_rechaza_si_todos_los_fragmentos_superan_el_umbral(monkeypatch):
 
     eventos = list(chat_service.preparar_stream_chat("sesion-prueba", "Consulta"))
 
-    assert any(chat_service.MENSAJE_SIN_CONTEXTO in evento for evento in eventos)
+    assert any(chat_service.MENSAJE_ORIENTACION in evento for evento in eventos)
     assert not any("Fragmento lejano." in evento for evento in eventos)

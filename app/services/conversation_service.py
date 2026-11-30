@@ -21,8 +21,14 @@ bloqueo_conversaciones = threading.RLock()
 
 # Carga todas las conversaciones activas almacenadas en el archivo JSON.
 def cargar_conversaciones():
-    with open(ARCHIVO_CONVERSACIONES, "r", encoding="utf-8") as archivo:
-        return json.load(archivo)
+    if not ARCHIVO_CONVERSACIONES.exists():
+        return {}
+
+    contenido = ARCHIVO_CONVERSACIONES.read_text(encoding="utf-8").strip()
+    if not contenido:
+        return {}
+
+    return json.loads(contenido)
 
 
 # Guarda todas las conversaciones activas mediante un archivo temporal.

@@ -97,8 +97,8 @@ def test_fastapi_stream():
         
         # Verifica que la pregunta fuera de contexto reciba la respuesta esperada.
         assert contenido_completo == (
-            "No encontré información suficiente en los documentos "
-            "para responder esta pregunta."
+            "Para orientarte mejor, dime a qué plataforma o documento te refieres "
+            "y qué necesitas saber o hacer."
         ), f"Respuesta inesperada: {contenido_completo}"
 
 

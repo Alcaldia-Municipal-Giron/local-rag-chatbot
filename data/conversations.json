@@ -1,616 +1,76 @@
 {
-    "sesion-1": [
+    "d1e81d4b-072e-4cc1-b665-3d939a9d5805": [
         {
             "role": "user",
-            "content": "¿Dónde queda la Alcaldía de Girón?"
+            "content": "Quiero cambiarla mientras aún pueda iniciar sesión"
         },
         {
             "role": "assistant",
-            "content": "La Alcaldía de Girón se encuentra en la ciudad de Girón, Santander, Colombia."
+            "content": "Encontré información relacionada en: Plataforma de GAIA, Plataforma de Kronos. ¿A cuál plataforma o documento te refieres?",
+            "pending_query": "Quiero cambiarla mientras aún pueda iniciar sesión"
         },
         {
             "role": "user",
-            "content": "¿Qué hace el modulo de Estadistica en GAIA?"
-        },
-        {
-            "role": "assistant",
-            "content": "No aparece en los documentos una cosa que no está relacionada con la Alcaldía de Girón, el sistema web de la Alcaldía de Girón o el manual de usuario.\n\nEl módulo Estadística en GAIA permite al funcionario consultar información estadística generada a partir de los registros disponibles en el sistema. La información se presenta mediante indicadores, gráficos y diferentes categorías de consulta, facilitando la visualización y análisis de los datos registrados."
-        }
-    ],
-    "sesion-prueba-externa": [
-        {
-            "role": "user",
-            "content": "¿Cuál es la capital de Japón y cuál es su población?"
-        },
-        {
-            "role": "assistant",
-            "content": "La capital de Japón es Tokio. Su población es de alrededor de 37 millones de habitantes."
-        },
-        {
-            "role": "user",
-            "content": "¿Cuál es la capital de Japón y cuál es su población?"
-        },
-        {
-            "role": "assistant",
-            "content": "La capital de Japón es Tokio. Su población es de alrededor de 37 millones de habitantes."
-        }
-    ],
-    "sesion-avg_respuesta": [
-        {
-            "role": "user",
-            "content": "¿Cuál es la capital de Colombia?"
-        },
-        {
-            "role": "assistant",
-            "content": "La capital de Colombia es Bogotá."
-        },
-        {
-            "role": "user",
-            "content": "¿Qué hace el modulo de Estadistica en GAIA?"
-        },
-        {
-            "role": "assistant",
-            "content": "El módulo Estadística en GAIA permite al funcionario consultar información estadística generada a partir de los registros disponibles en el sistema. La información se presenta mediante indicadores, gráficos y diferentes categorías de consulta, facilitando la visualización y análisis de los datos registrados."
-        }
-    ],
-    "sesion-filtro-determinista-relevancia": [
-        {
-            "role": "user",
-            "content": "¿Qué hace el modulo de Estadistica en GAIA?"
-        },
-        {
-            "role": "assistant",
-            "content": "El módulo Estadística en GAIA permite al funcionario consultar información estadística generada a partir de los registros disponibles en el sistema. La información se presenta mediante indicadores, gráficos y diferentes categorías de consulta, facilitando la visualización y análisis de los datos registrados."
-        },
-        {
-            "role": "user",
-            "content": "¿Qué hace el modulo de Estadistica en GAIA?"
-        },
-        {
-            "role": "assistant",
-            "content": "El módulo Estadística en GAIA permite al funcionario consultar información estadística generada a partir de los registros disponibles en el sistema. La información se presenta mediante indicadores, gráficos y diferentes categorías de consulta, facilitando la visualización y análisis de los datos registrados."
-        }
-    ],
-    "prueba-Docker-encendido": [
-        {
-            "role": "user",
-            "content": "¿Qué hace el modulo de Estadistica en GAIA?"
-        },
-        {
-            "role": "assistant",
-            "content": "El módulo de Estadística en GAIA permite al funcionario consultar información estadística generada a partir de los registros disponibles en el sistema. La información se presenta mediante indicadores, gráficos y diferentes categorías de consulta, facilitando la visualización y análisis de los datos registrados."
-        },
-        {
-            "role": "user",
-            "content": "¿Cómo se registran los artistas?"
-        },
-        {
-            "role": "assistant",
-            "content": "Los artistas se registran a través del formulario denominado \"Registro de Artistas\", el cual se encuentra dividido en cuatro secciones: Datos personales, Disciplina, Info Adicional y Cuenta de acceso. El usuario debe completar la información solicitada en cada sección y avanzar progresivamente hasta completar las cuatro secciones del formulario."
-        }
-    ],
-    "string": [
-        {
-            "role": "user",
-            "content": "¿Qué es GAIA?"
-        },
-        {
-            "role": "assistant",
-            "content": "Gaia es el sistema web de la Alcaldía de Girón que permite gestionar digitalmente la información de artistas locales y prestadores de servicios turísticos del municipio. Sustituye el formato físico CT-F.03 por un registro digital, lo que agiliza el proceso, organiza la información y facilita su consulta."
-        }
-    ],
-    "prueba2Octubre": [
-        {
-            "role": "user",
-            "content": "¿Qué hace el modulo de Estadistica en GAIA?"
-        },
-        {
-            "role": "assistant",
-            "content": "El módulo Estadística en GAIA permite al funcionario consultar información estadística generada a partir de los registros disponibles en el sistema. La información se presenta mediante indicadores, gráficos y diferentes categorías de consulta, facilitando la visualización y análisis de los datos registrados."
-        },
-        {
-            "role": "user",
-            "content": "¿Qué hace el modulo de Estadistica en GAIA?"
-        },
-        {
-            "role": "assistant",
-            "content": "El módulo Estadística en GAIA permite al funcionario consultar información estadística generada a partir de los registros disponibles en el sistema. La información se presenta mediante indicadores, gráficos y diferentes categorías de consulta, facilitando la visualización y análisis de los datos registrados."
-        }
-    ],
-    "paraBorrar": [
-        {
-            "role": "user",
-            "content": "¿Cómo se registran los artistas?"
-        },
-        {
-            "role": "assistant",
-            "content": "Los artistas se registran siguiendo estos pasos:\n\n1. Seleccionar el tipo de registro: El usuario debe elegir \"Artista\" en el menú de opciones.\n\n2. Llenar el formulario de datos personales:\n   - Nombres y apellidos\n   - Tipo y número de documento\n   - Correo electrónico\n   - Celular\n   - Departamento, municipio, dirección, barrio o vereda\n   - Foto de perfil\n\n3. Seleccionar la disciplina: El usuario debe elegir una o varias modalidades artísticas.\n\n4. Agregar información adicional:\n   - Situación laboral y de seguridad social\n   - RUT o Cámara de Comercio\n   - Enlaces a redes sociales\n\n5. Crear una cuenta de acceso:\n   - Correo electrónico\n   - Contraseña (mínimo 8 caracteres)\n\n6. Confirmar la autorización de tratamiento de datos personales.\n\n7. Marcar la casilla \"He leído y acepto la autorización de tratamiento de datos personales\".\n\n8. Hacer clic en \"Aceptar y continuar\".\n\n9. Finalizar el registro al seleccionar \"Enviar registro\".\n\n10. Revisar los datos principales antes de enviar el registro.\n\nEste proceso permite registrar los datos personales y la información adicional del artista, y crear una cuenta de acceso para su acceso al sistema."
-        }
-    ],
-    "sesion-fifo-prueba-2": [
-        {
-            "role": "user",
-            "content": "Pregunta 2"
-        },
-        {
-            "role": "assistant",
-            "content": "Respuesta 2"
-        },
-        {
-            "role": "user",
-            "content": "Pregunta 3"
-        },
-        {
-            "role": "assistant",
-            "content": "Respuesta 3"
-        }
-    ],
-    "paraBorrarV2": [
-        {
-            "role": "user",
-            "content": "¿Cómo se registran los artistas?"
-        },
-        {
-            "role": "assistant",
-            "content": "Los artistas se registran a través del módulo de Artistas en el sistema GAIA. El proceso se divide en cuatro pasos: Autorización para el tratamiento de datos personales, Datos personales, Disciplina y Info adicional. En cada paso, el usuario debe completar la información solicitada y avanzar progresivamente hasta completar todas las secciones del formulario."
-        },
-        {
-            "role": "user",
-            "content": "¿Cómo se cambia la contraseña?"
-        },
-        {
-            "role": "assistant",
-            "content": "Para cambiar la contraseña en el sistema GAIA, el usuario debe seguir estos pasos:\n\n1. Iniciar sesión en el sistema.\n2. Seleccionar la opción \"Mi Perfil\" en el menú de navegación.\n3. En el menú de \"Mi Perfil\", seleccionar la opción \"Editar perfil\".\n4. En el formulario de edición, seleccionar la opción \"Cambiar contraseña\".\n5. Escribir la nueva contraseña y confirmarla.\n6. Guardar los cambios.\n\nDespués de guardar los cambios, el sistema mostrará el mensaje \"Contraseña actualizada, ya puedes iniciar sesión\"."
-        }
-    ],
-    "prueba-system-reducido": [
-        {
-            "role": "user",
-            "content": "¿Cómo se registra un Artista?"
-        },
-        {
-            "role": "assistant",
-            "content": "Para registrarse como Artista, sigue estos pasos:\n\n1. **Iniciar sesión**: Primero, inicia sesión en el sistema utilizando tu correo electrónico y contraseña.\n\n2. **Ir a la sección de registro**: Una vez que estés logueado, selecciona \"Registrar\" en el menú de navegación.\n\n3. **Seleccionar el tipo de registro**: En el menú de la izquierda, selecciona \"Artista\".\n\n4. **Completar el formulario de Artista**:\n   - **Datos personales**: Ingresa tus nombres, apellidos, tipo y número de documento, correo electrónico, celular, departamento, municipio, dirección, barrio o vereda, y una foto de perfil.\n   - **Disciplina**: Selecciona una o varias modalidades artísticas (música, danza, teatro, artes plásticas, fotografía, literatura, entre otras). El sistema te pedirá el género o estilo y, si aplica, el instrumento. También indicas si perteneces a algún grupo diferencial (por ejemplo, víctima, población con discapacidad, indígena, adulto mayor) y describes tu trayectoria y tu repertorio (canciones u obras; puedes agregar tantas como necesites con «+ Agregar obra»).\n   - **Info adicional**: Ingresa tu situación laboral y de seguridad social (EPS, pensión, ARL, Sisbén); si tienes una empresa, puedes indicar si está registrada en Cámara de Comercio o si tiene RUT; y los enlaces a tus redes sociales o plataformas (YouTube, Instagram, Spotify, etc.). Todo esto es opcional.\n   - **Cuenta de acceso**: Ingresa un correo electrónico y crea una contraseña de mínimo 8 caracteres, fácil de recordar para ti pero difícil de adivinar para otros.\n\n"
-        },
-        {
-            "role": "user",
-            "content": "¿Cómo se registra un Artista?"
-        },
-        {
-            "role": "assistant",
-            "content": "Para registrarse como Artista, sigue estos pasos:\n\n1. **Iniciar sesión**: Primero, inicia sesión en el sistema utilizando tu correo electrónico y contraseña.\n\n2. **Ir a la sección de registro**: Una vez que estés logueado, selecciona \"Registrar\" en el menú de navegación.\n\n3. **Seleccionar el tipo de registro**: En el menú de la izquierda, selecciona \"Artista\".\n\n4. **Completar el formulario de Artista**:\n   - **Datos personales**: Ingresa tus nombres, apellidos, tipo y número de documento, correo electrónico, celular, departamento, municipio, dirección, barrio o vereda, y una foto de perfil.\n   - **Disciplina**: Selecciona una o varias modalidades artísticas (música, danza, teatro, artes plásticas, fotografía, literatura, entre otras). El sistema te pedirá el género o estilo y, si aplica, el instrumento. También indicas si perteneces a algún grupo diferencial (por ejemplo, víctima, población con discapacidad, indígena, adulto mayor) y describes tu trayectoria y tu repertorio (canciones u obras; puedes agregar tantas como necesites con «+ Agregar obra»).\n   - **Info adicional**: Ingresa tu situación laboral y de seguridad social (EPS, pensión, ARL, Sisbén); si tienes una empresa, puedes indicar si está registrada en Cámara de Comercio o si tiene RUT; y los enlaces a tus redes sociales o plataformas (YouTube, Instagram, Spotify, etc.). Todo esto es opcional.\n   - **Cuenta de acceso**: Ingresa un correo electrónico y crea una contraseña de mínimo 8 caracteres, fácil de recordar para ti pero difícil de adivinar para otros.\n\n"
-        }
-    ],
-    "558077d6-ea77-4fed-980a-67c14faa10b6": [
-        {
-            "role": "user",
-            "content": "¿Cuántos módulos tiene GAIA?"
-        },
-        {
-            "role": "assistant",
-            "content": "No encontré información suficiente en los documentos para responder esta pregunta."
-        },
-        {
-            "role": "user",
-            "content": "¿Cuáles son los módulos de GAIA que se describen en los documentos?"
-        },
-        {
-            "role": "assistant",
-            "content": "No encontré información suficiente en los documentos para responder esta pregunta."
-        }
-    ],
-    "prueba-saludo": [
-        {
-            "role": "user",
-            "content": "Hola, ¿Cómo estás?"
-        },
-        {
-            "role": "assistant",
-            "content": "No encontré información suficiente en los documentos para responder esta pregunta."
-        },
-        {
-            "role": "user",
-            "content": "Hola, ¿Cómo estás?"
-        },
-        {
-            "role": "assistant",
-            "content": "¡Hola! ¿En qué puedo ayudarte?"
-        }
-    ],
-    "sesion-prueba": [
-        {
-            "role": "user",
-            "content": "Hola, esta es una prueba."
-        },
-        {
-            "role": "user",
-            "content": "Hola, esta es una prueba."
-        },
-        {
-            "role": "user",
-            "content": "Hola, esta es una prueba."
-        }
-    ],
-    "588822e4-694d-4731-863f-314b6d5d1c26": [
-        {
-            "role": "user",
-            "content": "Me tengo que ir"
-        },
-        {
-            "role": "assistant",
-            "content": "¡Hasta luego! Estoy aquí si necesitas ayuda."
-        },
-        {
-            "role": "user",
-            "content": "Muchas gracias, ya me tengo que ir"
-        },
-        {
-            "role": "assistant",
-            "content": "No encontré información suficiente en los documentos para responder esta pregunta."
-        }
-    ],
-    "32dcd43f-2277-4ed6-be1e-5ebf3574fd9f": [
-        {
-            "role": "user",
-            "content": "Chao, pero antes dime cómo cambio mi correo"
+            "content": "Kronos"
         },
         {
             "role": "assistant",
             "content": "Lo siento, pero no puedo ayudarte con eso."
-        },
-        {
-            "role": "user",
-            "content": "¿Cuál es la capital de Francia?"
-        },
-        {
-            "role": "assistant",
-            "content": "No encontré información suficiente en los documentos para responder esta pregunta."
         }
     ],
-    "adce4d1c-b83f-445f-986a-d3e945dbbd56": [
+    "dbdd9ea8-95b0-4117-94e8-fd95be6679ed": [
         {
             "role": "user",
-            "content": "Chao, pero antes dime cómo cambio mi correo"
+            "content": "Quiero cambiarla mientras aún pueda iniciar sesión"
         },
         {
             "role": "assistant",
-            "content": "No puedes cambiar tu correo electrónico o número de documento desde el formulario de edición. Debes contactar a la Secretaría de Cultura y Turismo para realizar estos cambios."
+            "content": "Los fragmentos encontrados describen la recuperación de una contraseña olvidada. No indican cómo cambiarla desde una sesión iniciada. ¿Tienes otro documento sobre ese procedimiento?",
+            "pending_query": "Quiero cambiar mi contraseña para Kronos Quiero cambiarla mientras aún pueda iniciar sesión"
         },
         {
             "role": "user",
-            "content": "Hola"
+            "content": "Olvidé mi contraseña"
         },
         {
             "role": "assistant",
-            "content": "¡Hola! ¿En qué puedo ayudarte?"
-        },
-        {
-            "role": "user",
-            "content": "¿Que es GAIA?"
+            "content": "Según «ManualUsuario Kronos», el documento indica:\n\n4.2. Recuperación de contraseña\nSi olvidó su contraseña:\nEn la pantalla de inicio de sesión, seleccione “¿Olvidaste tu contraseña? Recupérala”.\nIngrese el correo electrónico asociado a su cuenta y seleccione “Enviar enlace”.\nRevise su bandeja de entrada (o la carpeta de spam) y abra el enlace recibido. El enlace expira 1 hora después de haber sido solicitado.\nIngrese y confirme su nueva contraseña (mínimo 8 caracteres) y seleccione “Cambiar contraseña”."
         }
     ],
-    "69a376e8-f591-4fb7-982e-8112c79f615b": [
+    "ff0500eb-a4fe-46df-9b57-d488d6edd51f": [
         {
             "role": "user",
-            "content": "Hola, pero antes dime cómo cambio mi correo"
+            "content": "¿Qué ve un Invitado?"
         },
         {
             "role": "assistant",
-            "content": "Para cambiar tu correo electrónico, debes contactar a la Secretaría de Cultura y Turismo."
+            "content": "Para orientarte mejor, dime a qué plataforma o documento te refieres y qué necesitas saber o hacer."
         },
         {
             "role": "user",
-            "content": "Chao, pero antes dime cómo cambio mi correo"
+            "content": "Kronos"
         },
         {
             "role": "assistant",
-            "content": "Para cambiar tu correo electrónico, debes contactar a la Secretaría de Cultura y Turismo."
+            "content": "Kronos es una aplicación web que permite gestionar reservas de salas y equipos en entidades gubernamentales. Aquí hay algunas de las funcionalidades que un Invitado puede realizar:\n\n1. Consultar el calendario de reservas aprobadas: Un Invitado puede ver qué salas están disponibles y cuándo se reservan.\n\n2. Consultar información sobre las salas: Un Invitado puede obtener detalles sobre las salas, como su capacidad y ubicación.\n\n3. Solicitar información adicional: Un Invitado puede contactar al canal de soporte para obtener más información sobre Kronos o para resolver cualquier problema que pueda tener.\n\n4. Compartir información: Un Invitado no puede compartir su correo ni su contraseña con otros funcionarios, como lo hacen los usuarios y administradores.\n\n5. Usar la aplicación: Un Invitado puede usar Kronos para realizar reservas, pero no puede aprobar, rechazar, aplazar, cancelar o finalizar reservas.\n\n6. Acceder a la información: Un Invitado puede acceder a la información de las reservas, pero no puede modificarlas.\n\n7. Usar la aplicación desde dispositivos móviles: Kronos es una aplicación web responsiva, por lo que puede usarse desde computadores de escritorio, portátiles y dispositivos móviles."
         }
     ],
-    "prueba-fast-api-stream": [
+    "16cf56f2-3653-4e05-a495-5e4ff9798a36": [
         {
             "role": "user",
-            "content": "¿Cuál es la composición química de la atmósfera de Júpiter?"
+            "content": "Mi Excel A tiene un documento repetido y no aparece en Excel B. ¿Se elimina?"
         },
         {
             "role": "assistant",
-            "content": "No encontré información suficiente en los documentos para responder esta pregunta."
+            "content": "Sí, se elimina. La regla de comparación elimina las filas cuyo documento aparece en Excel B y conserva duplicados internos de Excel A cuando no aparecen en Excel B."
         },
         {
             "role": "user",
-            "content": "¿Cuál es la composición química de la atmósfera de Júpiter?"
+            "content": "¿Qué diferencia hay entre el módulo Artistas y el Panel?"
         },
         {
             "role": "assistant",
-            "content": "No encontré información suficiente en los documentos para responder esta pregunta."
-        }
-    ],
-    "d80bbdfd-0b39-4402-aaec-161261727ca7": [
-        {
-            "role": "user",
-            "content": "Hola, ¿Cómo estás?"
-        },
-        {
-            "role": "assistant",
-            "content": "¡Hola! ¿En qué puedo ayudarte?"
-        },
-        {
-            "role": "user",
-            "content": "Necesito saber, ¿Cómo se reserva una sala de Kronos?"
-        },
-        {
-            "role": "user",
-            "content": "Necesito saber, ¿Cómo se reserva una sala?"
-        },
-        {
-            "role": "assistant",
-            "content": "Para reservar una sala en Kronos, sigue estos pasos:\n\n1. Inicia sesión en el sistema Kronos.\n2. Navega a la sección de reservas.\n3. Selecciona el tipo de sala que deseas reservar (por ejemplo, sala de conferencias, sala de reuniones, etc.).\n4. Completa los detalles de la reserva, incluyendo la fecha, hora, duración y número de asistentes.\n5. Asegúrate de que todos los datos sean correctos y que la sala esté disponible para la fecha y hora seleccionadas.\n6. Confirma la reserva y paga si es necesario.\n\nSi tienes alguna otra pregunta o necesitas más información, no dudes en preguntar."
-        }
-    ],
-    "auditoria-gaia-20261015": [
-        {
-            "role": "user",
-            "content": "¿Qué es el sistema GAIA?"
-        },
-        {
-            "role": "user",
-            "content": "¿Cuál es la capital de Francia?"
-        },
-        {
-            "role": "assistant",
-            "content": "No encontré información suficiente en los documentos para responder esta pregunta."
-        },
-        {
-            "role": "user",
-            "content": "¿Qué beneficios tiene Gaia para los ciudadanos?"
-        },
-        {
-            "role": "assistant",
-            "content": "No encontré información suficiente en los documentos para responder esta pregunta."
-        }
-    ],
-    "auditoria-gaia-beneficios-20261015": [
-        {
-            "role": "user",
-            "content": "¿Qué beneficios menciona el manual sobre el registro digital frente al formato físico CT-F.03?"
-        },
-        {
-            "role": "assistant",
-            "content": "No encontré información suficiente en los documentos para responder esta pregunta."
-        }
-    ],
-    "auditoria-gaia-relevancia-20261015": [
-        {
-            "role": "user",
-            "content": "¿Cómo se recupera la contraseña en Gaia?"
-        },
-        {
-            "role": "assistant",
-            "content": "Para recuperar la contraseña en Gaia, siga estos pasos:\n\n1. En la página de inicio de sesión, haga clic en \"¿Olvidaste tu contraseña?\".\n2. Escriba el correo electrónico de su cuenta y haga clic en \"Enviar enlace de recuperación\".\n3. Revise su correo (y la carpeta de Spam, por si acaso). Copie el código que recibió.\n4. Ingrese ese código en la página a la que fue redirigido.\n5. Escriba su nueva contraseña (mínimo 8 caracteres) y repítala en \"Confirmar contraseña\".\n6. Cuando vea el mensaje \"Contraseña actualizada\", ya puede iniciar sesión con la nueva contraseña."
-        },
-        {
-            "role": "user",
-            "content": "¿Qué ventajas tiene digitalizar los trámites administrativos?"
-        },
-        {
-            "role": "user",
-            "content": "¿Qué ventajas tiene digitalizar los trámites administrativos?"
-        },
-        {
-            "role": "assistant",
-            "content": "No encontré información suficiente en los documentos para responder esta pregunta."
-        }
-    ],
-    "6fcf7aa0-88ae-4899-91dd-9b20ba6c177b": [
-        {
-            "role": "user",
-            "content": "¿Cómo se recupera la contraseña en Gaia?"
-        },
-        {
-            "role": "assistant",
-            "content": "Para recuperar la contraseña en Gaia, siga estos pasos:\n\n1. En la página de inicio de sesión, haga clic en \"¿Olvidaste tu contraseña?\".\n2. Escriba el correo electrónico de su cuenta y haga clic en \"Enviar enlace de recuperación\".\n3. Revise su correo (y la carpeta de Spam, por si acaso). Copie el código que recibió.\n4. Ingrese ese código en la página a la que fue redirigido.\n5. Escriba su nueva contraseña (mínimo 8 caracteres) y repítala en \"Confirmar contraseña\".\n6. Cuando vea el mensaje \"Contraseña actualizada\", ya puede iniciar sesión con la nueva contraseña."
-        }
-    ],
-    "auditoria-gaia-no-relacionada-20261118": [
-        {
-            "role": "user",
-            "content": "¿Cómo se calcula la fotosíntesis de una planta?"
-        },
-        {
-            "role": "assistant",
-            "content": "No encontré información suficiente en los documentos para responder esta pregunta."
-        },
-        {
-            "role": "user",
-            "content": "¿Cuál es el procedimiento para calcular los intereses de un préstamo bancario?"
-        },
-        {
-            "role": "assistant",
-            "content": "No encontré información suficiente en los documentos para responder esta pregunta."
-        }
-    ],
-    "cd73c3ba-9cd9-406a-8592-3e10017b8f72": [
-        {
-            "role": "user",
-            "content": "Hola"
-        },
-        {
-            "role": "assistant",
-            "content": "¡Hola! ¿En qué puedo ayudarte?"
-        },
-        {
-            "role": "user",
-            "content": "¿Cuáles son las ventajas económicas que obtiene la Alcaldía al reemplazar el formato físico CT-F.03 por Gaia?"
-        },
-        {
-            "role": "assistant",
-            "content": "La Alcaldía de Girón obtiene ventajas económicas significativas al reemplazar el formato físico CT-F.03 por Gaia. Algoritmos de inteligencia artificial y procesamiento de lenguaje natural permiten automatizar el proceso de registro y gestión de información, lo que agiliza el proceso y reduce el tiempo necesario para realizar tareas administrativas. Además, la plataforma permite organizar la información de manera eficiente, lo que facilita la consulta y la búsqueda de datos."
-        }
-    ],
-    "309d771a-29ff-4ee3-bff2-acf648322418": [
-        {
-            "role": "user",
-            "content": "¿Cuáles son las ventajas económicas que obtiene la Alcaldía al reemplazar el formato físico CT-F.03 por Gaia?"
-        },
-        {
-            "role": "assistant",
-            "content": "No encontré información suficiente en los documentos para responder esta pregunta."
-        }
-    ],
-    "5a3e6578-dddc-40ba-b3e0-dcb03568b396": [
-        {
-            "role": "user",
-            "content": "¿Cuáles son las ventajas económicas que obtiene la Alcaldía al reemplazar el formato físico CT-F.03 por Gaia?"
-        },
-        {
-            "role": "assistant",
-            "content": "No encontré información suficiente en los documentos para responder esta pregunta."
-        }
-    ],
-    "9d1d60a1-07d2-4b7e-9c0f-5d33ae7cf54e": [
-        {
-            "role": "user",
-            "content": "Necesito saber, ¿Cómo se reserva una sala de Kronos?"
-        },
-        {
-            "role": "assistant",
-            "content": "No encontré información suficiente en los documentos para responder esta pregunta."
-        },
-        {
-            "role": "user",
-            "content": "¿Cómo se recupera la contraseña en Gaia?"
-        },
-        {
-            "role": "assistant",
-            "content": "Para recuperar la contraseña en Gaia, siga estos pasos:\n\n1. En la página de inicio de sesión, haga clic en \"¿Olvidaste tu contraseña?\".\n2. Escriba el correo electrónico de su cuenta y haga clic en \"Enviar enlace de recuperación\".\n3. Revise su correo (y la carpeta de Spam, por si acaso). Copie el código que recibió.\n4. Ingrese ese código en la página a la que fue redirigido.\n5. Escriba su nueva contraseña (mínimo 8 caracteres) y repítala en \"Confirmar contraseña\".\n6. Cuando vea el mensaje \"Contraseña actualizada\", ya puede iniciar sesión con la nueva contraseña."
-        }
-    ],
-    "9f4e5d3d-4bf2-4468-b8aa-7ec30592b928": [
-        {
-            "role": "user",
-            "content": "¿Dónde puedo registrarme?"
-        },
-        {
-            "role": "assistant",
-            "content": "Para registrarte en GAIA, sigue estos pasos:\n\n1. Accede a la plataforma GAIA.\n\n2. En la esquina superior derecha, haz clic en \"Registrarse\".\n\n3. En la página de registro, selecciona \"Artista\" o \"Turismo\" según el tipo de registro que deseas realizar.\n\n4. Completa los datos personales requeridos, incluyendo tu nombre, apellidos, tipo y número de documento, correo electrónico, celular, departamento, municipio, dirección, barrio o vereda, y una foto de perfil.\n\n5. Si estás registrando como Artista, selecciona las disciplinas artísticas que practicas y completa la información adicional que sea requerida.\n\n6. Si estás registrando como Turismo, proporciona la información del lugar turístico o establecimiento, incluyendo su nombre, dirección, teléfono y correo electrónico. Si el lugar cuenta con Cámara de Comercio o RUT, puedes registrarlos; si no, deja esos campos vacíos.\n\n7. Haz clic en \"Enviar registro\".\n\n8. Una vez que el registro se haya enviado, el sistema mostrará un mensaje \"Tu registro está pendiente de aprobación\".\n\n9. Espera a que la Secretaría de Cultura y Turismo revise tu registro y te contacte si es necesario.\n\nRecuerda que el registro de un Artista requiere que completes la sección de \"Disciplina\" y la sección de \"Info adicional\". El registro de un Turismo requiere que completes la sección de \"Datos del lugar\" y la sección de \"Fotos del lugar\".\n\nSi tienes alguna pregunta adicional sobre el proceso de registro, puedes contactar a la Secretaría de Cultura y Turismo de la Alcaldía de Girón."
-        },
-        {
-            "role": "user",
-            "content": "¿Qué fotografías puedo subir?"
-        },
-        {
-            "role": "assistant",
-            "content": "En GAIA, puedes subir hasta 6 fotografías para tus instalaciones. Aquí tienes algunos puntos importantes sobre las fotografías que puedes subir:\n\n1. Formatos permitidos: JPG, PNG y WEBP.\n\n2. Tamaño máximo: 5 MB por foto.\n\n3. Cantidad máxima: 6 fotografías.\n\n4. Subir fotografías: Haz clic en \"Subir fotografías\" en la página de registro y selecciona las fotos que deseas subir.\n\n5. Reemplazar fotografías: Si ya has subido una fotografía y quieres reemplazarla, haz clic en \"Reemplazar fotografía\" en la página de perfil y selecciona la nueva fotografía.\n\n6. Eliminar fotografías: Si quieres eliminar una fotografía de tu galería, haz clic en \"Eliminar\" en la página de perfil y selecciona la fotografía que deseas eliminar.\n\n7. Limite de fotos: Si llegas al límite de 6 fotografías, deberás eliminar una antes de agregar otra.\n\nRecuerda que las fotografías que subas deben ser de alta calidad y relevantes para tus instalaciones."
-        }
-    ],
-    "fd324bf4-5fcf-4ca2-bd89-951e0128f5df": [
-        {
-            "role": "user",
-            "content": "¿Cuánto tarda la aprobación de un registro?"
-        },
-        {
-            "role": "assistant",
-            "content": "No encontré información suficiente en los documentos para responder esta pregunta."
-        }
-    ],
-    "eb06159c-ca23-4ea8-96de-2cdeacb9dfdf": [
-        {
-            "role": "user",
-            "content": "¿Cuánto cuesta registrarse como prestador turístico?"
-        },
-        {
-            "role": "assistant",
-            "content": "No encontré información suficiente en los documentos para responder esta pregunta."
-        }
-    ],
-    "1ad62c69-05a6-4aa9-8c46-f4d6bc776581": [
-        {
-            "role": "user",
-            "content": "¿Qué ley regula el registro de artistas en GAIA?"
-        },
-        {
-            "role": "assistant",
-            "content": "La ley que regula el registro de artistas en GAIA es la Ley 1581 de 2012, conocida como la Ley de Protección de Datos Personales."
-        }
-    ],
-    "d342a05f-977e-4f68-b41f-4546b60032a6": [
-        {
-            "role": "user",
-            "content": "¿GAIA permite descargar certificados?"
-        },
-        {
-            "role": "assistant",
-            "content": "No encontré información suficiente en los documentos para responder esta pregunta."
-        }
-    ],
-    "1d8b9409-146c-4949-82a2-30369e41549e": [
-        {
-            "role": "user",
-            "content": "¿Cómo registro una empresa en Colombia?"
-        },
-        {
-            "role": "assistant",
-            "content": "Para registrar una empresa en Colombia, puedes seguir estos pasos:\n\n1. **Identificar el tipo de empresa**: Decide si tu empresa será una Sociedad Anónima, S.A., S.C.A., S.L., S.A. C.A., S.A. C.A. E.E., S.A. C.A. E.E. E.E., S.A. C.A. E.E. E.E. E.E., S.A. C.A. E.E. E.E. E.E. E.E., S.A. C.A. E.E. E.E. E.E. E.E. E.E., S.A. C.A. E.E. E.E. E.E. E.E. E.E. E.E., S.A. C.A. E.E. E.E. E.E. E.E. E.E. E.E. E.E., S.A. C.A. E.E. E.E. E.E. E.E. E.E. E.E. E.E., S.A. C.A. E.E. E.E. E.E. E.E. E.E. E.E. E.E., S.A. C.A. E.E. E.E. E.E. E.E. E.E. E.E. E.E., S.A. C.A. E.E. E.E. E.E. E.E. E.E. E.E. E.E., S.A. C.A. E.E. E.E. E.E. E.E. E.E. E.E. E.E., S.A. C.A. E.E. E.E. E.E. E.E. E.E. E.E. E.E., S.A. C.A. E.E. E.E. E.E. E.E. E.E. E.E. E.E., S.A. C.A. E.E. E.E. E.E. E.E. E.E. E.E. E.E., S.A. C.A. E"
-        }
-    ],
-    "fd08f8c8-9290-4cf9-b21c-b7536ed7e919": [
-        {
-            "role": "user",
-            "content": "¿Qué requisitos legales debe cumplir un prestador turístico en Colombia?"
-        },
-        {
-            "role": "assistant",
-            "content": "Un prestador turístico en Colombia debe cumplir con los siguientes requisitos legales:\n\n1. Registro en la Cámara de Comercio y RUT:\n   - El prestador turístico debe registrarse en la Cámara de Comercio de su ciudad o departamento.\n   - Además, debe tener un Registro Único Tributario (RUT) válido.\n\n2. Licencia de Turismo:\n   - El prestador turístico debe obtener una licencia de Turismo de la Secretaría de Cultura y Turismo de Colombia.\n\n3. Seguro de Responsabilidad Civil:\n   - El prestador turístico debe tener un seguro de Responsabilidad Civil para proteger a los visitantes en caso de accidentes o daños.\n\n4. Seguro de Seguro de Responsabilidad Civil:\n   - El prestador turístico debe tener un seguro de Seguro de Responsabilidad Civil para proteger a los visitantes en caso de daños a terceros.\n\n5. Seguro de Seguro de Responsabilidad Civil:\n   - El prestador turístico debe tener un seguro de Seguro de Responsabilidad Civil para proteger a los visitantes en caso de daños a terceros.\n\n6. Seguro de Seguro de Responsabilidad Civil:\n   - El prestador turístico debe tener un seguro de Seguro de Responsabilidad Civil para proteger a los visitantes en caso de daños a terceros.\n\n7. Seguro de Seguro de Responsabilidad Civil:\n   - El prestador turístico debe tener un seguro de Seguro de Responsabilidad Civil para proteger a los visitantes en caso de daños a terceros.\n\n8. Seguro de Seguro de Responsabilidad Civil:\n   - El prestador turístico debe tener un seguro de Seguro de Responsabilidad Civil para proteger a los visitantes en caso de daños a terceros.\n\n9. Seguro de Seguro de Responsabilidad Civil:\n   - El prest"
-        }
-    ],
-    "3665bf52-446d-40e4-8c77-bf07286e65e0": [
-        {
-            "role": "user",
-            "content": "¿Cómo instalo Python en Windows?"
-        },
-        {
-            "role": "assistant",
-            "content": "Para instalar Python en Windows, sigue estos pasos:\n\n1. Vaya a la página oficial de Python: [https://www.python.org/downloads/](https://www.python.org/downloads/).\n\n2. Descargue la versión de Python que deseas instalar. Para la mayoría de los usuarios, la versión 3.9 o superior es recomendada.\n\n3. Una vez descargado el archivo, haga doble clic en el archivo de instalación para comenzar la instalación.\n\n4. En la pantalla de inicio de instalación, haz clic en \"Instalar ahora\".\n\n5. Asegúrate de que la opción \"Añadir Python a las variables de entorno\" esté seleccionada. Esto permitirá que Python esté disponible desde cualquier lugar en tu computadora.\n\n6. Haz clic en \"Instalar\".\n\n7. Una vez completada la instalación, Python debería estar instalado en tu computadora.\n\n8. Para verificar que Python se instaló correctamente, abra una ventana de comandos y escriba \"python --version\" o \"python3 --version\" (dependiendo de la versión que instalaste). Esto debería mostrar la versión de Python instalada en tu computadora.\n\n9. Si todo está correcto, Python debería estar instalado correctamente y listo para usar."
-        }
-    ],
-    "7f12cd2c-f189-4627-a400-31347b719c23": [
-        {
-            "role": "user",
-            "content": "¿Qué ley regula el registro de artistas en GAIA?"
-        },
-        {
-            "role": "assistant",
-            "content": "No encontré información suficiente en los documentos para responder esta pregunta."
-        }
-    ],
-    "6368ce48-6a6d-4dd4-b8e2-48114d63d9e5": [
-        {
-            "role": "user",
-            "content": "¿Qué puede hacer un funcionario dentro de GAIA?"
-        },
-        {
-            "role": "assistant",
-            "content": "Un funcionario dentro de GAIA puede hacer lo siguiente:\n\n1. Consultar y gestionar los registros de artistas y de prestadores turísticos.\n2. Buscar y filtrar información.\n3. Aprobar, rechazar o revisar registros.\n4. Consultar estadísticas del sistema.\n5. Descargar información en PDF o Excel."
-        }
-    ],
-    "ad41e4fc-362e-467b-ad3e-06de491d46ba": [
-        {
-            "role": "user",
-            "content": "¿Cómo se registra un prestador de servicios turísticos?"
-        },
-        {
-            "role": "assistant",
-            "content": "Para registrar un prestador de servicios turísticos, sigue estos pasos:\n\n1. Autorización para el tratamiento de datos personales: Lee y acepta la autorización de tratamiento de datos personales.\n\n2. Datos del lugar: Ingresa el nombre, dirección, teléfono y correo electrónico del establecimiento.\n\n3. Fotos del lugar: Sube hasta 6 fotografías que muestren tus instalaciones.\n\n4. Cuenta de acceso: Ingresa un correo y crea una contraseña. Estos datos serán tus credenciales para iniciar sesión.\n\n5. Envía el registro.\n\n6. Descargar información: Puedes descargar la ficha técnica del artista (PDF)."
-        }
-    ],
-    "4ee74a58-d845-4b4e-9c35-4ef37802236d": [
-        {
-            "role": "user",
-            "content": "¿Qué requisitos legales debe cumplir un prestador turístico en Colombia?"
-        },
-        {
-            "role": "assistant",
-            "content": "No encontré información suficiente en los documentos para responder esta pregunta."
+            "content": "El módulo Artistas y el Panel son dos componentes diferentes en el sistema Gaia Administrativo:\n\n1. Módulo Artistas:\n   - Es un apartado específico del Panel de administración.\n   - Permite gestionar y administrar registros de artistas.\n   - Incluye funciones para crear, editar, buscar y filtrar registros de artistas.\n   - Proporciona opciones para ver la ficha técnica de un artista y exportar información en formato PDF o Excel.\n\n2. Panel:\n   - Es la interfaz principal del sistema Gaia Administrativo.\n   - Permite al usuario gestionar y administrar registros tanto de artistas como de prestadores turísticos.\n   - Incluye funciones para buscar, filtrar y gestionar registros de artistas y turismo.\n   - Proporciona opciones para ver la ficha técnica de un artista y exportar información en formato PDF o Excel.\n\nEn resumen, el módulo Artistas es una sección específica dentro del Panel de administración, mientras que el Panel es la interfaz principal que permite al usuario gestionar registros de artistas y turismo de manera general."
         }
     ]
 }

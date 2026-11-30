@@ -439,6 +439,9 @@ El sistema procesa la pregunta mediante el flujo RAG y devuelve la respuesta med
 POST /documents/upload
 
 Permite cargar documentos para posteriormente procesarlos e indexarlos.
+El formulario puede incluir `source_label` (por ejemplo, `GAIA` o `KRONOS`).
+Los documentos con la misma plataforma deben compartir la misma etiqueta.
+Si se omite, se usa el nombre del archivo para identificar la fuente.
 
 ---
 
@@ -462,9 +465,13 @@ PostgreSQL + pgvector
     ↓
 Búsqueda por similitud
     ↓
-Top 3 resultados
+Hasta 12 candidatos en una búsqueda
     ↓
-Filtro de relevancia
+Filtro de distancia por fragmento (máximo 0.50)
+    ↓
+Aclaración si aparecen varias fuentes cercanas
+    ↓
+Hasta 3 fragmentos para responder
     ↓
 context_builder.py
     ↓
@@ -492,11 +499,33 @@ MAX_DISTANCE = 0.50
 
 En pgvector, una distancia menor representa una mayor similitud.
 
-Si no existen resultados suficientes o la mejor distancia supera el límite establecido, el sistema no consulta a Ollama y devuelve:
+Si ningún fragmento supera el filtro, el sistema orienta al usuario para que
+indique la plataforma o el documento y el aspecto que necesita. Si hay varias
+fuentes cercanas, pregunta cuál corresponde sin llamar a Ollama. Una respuesta
+breve como `GAIA` conserva la consulta anterior solo después de una aclaración
+explícita. Si una petición breve encuentra varios manuales de la misma plataforma,
+pregunta por el tipo de usuario o cuenta. Estas aclaraciones usan la misma búsqueda
+y registran el tiempo total sin Ollama en el backend.
 
-No encontré información suficiente en los documentos para responder esta pregunta.
+Si el usuario menciona una plataforma sin documento identificado, el chat no atribuye
+la información de otra fuente a esa plataforma. Cuando una consulta sobre contraseña
+puede referirse tanto a recuperación por olvido como a un cambio con sesión iniciada,
+pregunta cuál situación corresponde antes de dar pasos. Si la respuesta identifica
+un tipo de usuario presente en el nombre de un documento, prioriza ese documento.
+Solo se interpreta un nombre como plataforma ausente cuando el usuario lo presenta
+como tal o responde a una aclaración de fuente; un país mencionado en una pregunta
+no se convierte en nombre de plataforma. Las preguntas completas se envían al modelo
+sin respuestas anteriores. Si los fragmentos no contienen el dato legal, de costo o
+de plazo solicitado, el chat explica qué falta y ofrece una pregunta de seguimiento
+sin invocar a Ollama.
+Cuando una pregunta de procedimiento coincide con varios manuales de la misma
+plataforma, el chat muestra las opciones numeradas. Al elegir un manual, filtra la
+búsqueda por ese archivo. Si encuentra una sección numerada que responde claramente,
+la presenta como extracto y señala si esa sección no describe el envío final; así
+evita combinar los pasos de roles distintos y no necesita generar texto con Ollama.
 
-Esto evita que el modelo genere respuestas utilizando información externa a los documentos.
+La distancia es solo un filtro de similitud; una pregunta ajena puede parecerse
+a los documentos, por lo que las respuestas generadas también requieren revisión.
 
 ---
 

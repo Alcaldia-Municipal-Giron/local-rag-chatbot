@@ -3,15 +3,15 @@ from app.rag.embedding_service import generar_embedding
 from app.rag.vector_store import search
 
 
-def recuperar_contexto(pregunta: str, top_k: int = 5):
+def recuperar_contexto(pregunta: str, top_k: int = 5, filenames=None):
     # Genera el embedding de la pregunta para realizar la búsqueda semántica.
     embedding = generar_embedding(pregunta)
 
     # Recupera los fragmentos más cercanos a la pregunta en PostgreSQL.
-    resultados = search(
-        embedding,
-        top_k=top_k
-    )
+    opciones = {"top_k": top_k}
+    if filenames:
+        opciones["filenames"] = filenames
+    resultados = search(embedding, **opciones)
 
     # Muestra el contenido completo de cada fragmento para auditar
     # qué información está recuperando el sistema RAG.

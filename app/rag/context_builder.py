@@ -19,10 +19,10 @@ def construir_contexto(resultados):
             f"Caracteres: {len(texto)}"
         )
 
-        fragmento = (
-            f"[Fragmento {posicion}]\n"
-            f"{texto}"
-        )
+        fragmento = f"[Fragmento {posicion}]\n"
+        if resultado.get("filename"):
+            fragmento += f"Documento: {resultado['filename']}\n"
+        fragmento += texto
 
         fragmentos.append(fragmento)
 
