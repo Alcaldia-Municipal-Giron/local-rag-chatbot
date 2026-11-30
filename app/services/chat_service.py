@@ -1,4 +1,3 @@
-
 import json
 import time
 
@@ -16,7 +15,6 @@ from app.services.intent_service import (
     detectar_intencion,
     obtener_respuesta_intencion,
 )
-
 
 # Mantiene el mismo mensaje cuando no se encuentra contexto relevante.
 MENSAJE_SIN_CONTEXTO = (
@@ -112,9 +110,7 @@ def preparar_stream_chat(
 
     # Obtiene una respuesta directa si se reconoció una intención social.
     respuesta_social = (
-        obtener_respuesta_intencion(intencion)
-        if intencion is not None
-        else None
+        obtener_respuesta_intencion(intencion) if intencion is not None else None
     )
 
     # Resuelve las intenciones sociales sin consultar el RAG ni Ollama.
@@ -159,8 +155,14 @@ def preparar_stream_chat(
 
     tiempo_rag = time.perf_counter() - inicio_rag
 
-    # Comprueba si el mejor resultado supera el umbral de distancia.
-    if not resultados or resultados[0]["distance"] > MAX_DISTANCE:
+    # Solo entrega al modelo los fragmentos dentro del umbral.
+    resultados = [
+        resultado
+        for resultado in resultados
+        if resultado["distance"] <= MAX_DISTANCE
+    ]
+
+    if not resultados:
         tiempo_guardado_respuesta = guardar_respuesta(
             session_id=session_id,
             respuesta=MENSAJE_SIN_CONTEXTO,
@@ -198,45 +200,74 @@ def preparar_stream_chat(
 
     contexto = construir_contexto(resultados)
 
-    tiempo_construccion_contexto = (
-        time.perf_counter() - inicio_contexto
-    )
+    tiempo_construccion_contexto = time.perf_counter() - inicio_contexto
 
     # Prepara las instrucciones del modelo y el historial de conversación.
-    messages = [
-        {
-            "role": "system",
-            "content": f"""
+    messages = (
+        [
+            {
+                "role": "system",
+                "content": f"""
 Eres un asistente de consulta documental.
 
-Responde siempre en español y utiliza únicamente la información del CONTEXTO.
+Tu función es responder preguntas utilizando exclusivamente la información
+proporcionada en el CONTEXTO.
 
-REGLAS:
-1. No uses conocimientos externos ni información que no aparezca en el CONTEXTO.
-2. No inventes, supongas ni completes datos faltantes.
-3. Responde solo cuando el CONTEXTO contenga información suficiente y directamente relacionada con la pregunta.
-4. Para datos específicos o procedimientos, utiliza únicamente información explícitamente presente en el CONTEXTO.
-5. Si el CONTEXTO no contiene información suficiente, responde exactamente:
+REGLAS OBLIGATORIAS:
 
-"{MENSAJE_SIN_CONTEXTO}"
+1. FUENTE DE INFORMACIÓN
+   - Utiliza únicamente la información contenida en el CONTEXTO.
+   - No utilices conocimientos externos.
+   - No inventes, supongas ni completes información que no esté documentada.
 
-Si existe información suficiente, responde de forma clara, directa y concisa.
+2. INFORMACIÓN COMPLETA
+   - Si el CONTEXTO contiene información suficiente para responder la pregunta,
+     proporciona una respuesta clara, directa y precisa.
+   - Conserva el significado de la información original.
+
+3. INFORMACIÓN PARCIAL
+   - Si el CONTEXTO contiene información relacionada con la pregunta, pero no
+     permite responder todos sus aspectos, proporciona una respuesta parcial.
+   - Incluye únicamente los datos que estén respaldados por el CONTEXTO.
+   - Explica expresamente qué información solicitada no está especificada
+     en los documentos.
+   - No rechaces toda la respuesta cuando exista información útil y documentada.
+
+4. INFORMACIÓN NO DOCUMENTADA
+   - No afirmes ahorros económicos, reducción de costos, porcentajes, cifras,
+     fechas, resultados, tecnologías, algoritmos, herramientas ni beneficios
+     específicos si no aparecen expresamente en el CONTEXTO.
+   - No conviertas una mejora operativa en una afirmación de ahorro económico.
+   - No atribuyas funcionalidades o tecnologías que los documentos no mencionen.
+   - Cuando falte un dato solicitado, indica que los documentos no lo especifican.
+
+5. AUSENCIA DE INFORMACIÓN RELACIONADA
+   - Si el CONTEXTO no contiene información directamente relacionada con
+     la pregunta, responde exactamente:
+     "{MENSAJE_SIN_CONTEXTO}"
+   - Esta regla no debe aplicarse cuando exista información relacionada
+     que permita elaborar una respuesta parcial.
+
+6. REDACCIÓN
+   - Responde siempre en español.
+   - Utiliza un lenguaje claro, directo y conciso.
+   - No agregues conclusiones, explicaciones o recomendaciones que no estén
+     respaldadas por el CONTEXTO.
 
 CONTEXTO:
 
 {contexto}
 """,
-        }
-    ] + historial
+            }
+        ]
+        + historial
+    )
 
     # Calcula las métricas del prompt. El contexto ya forma parte del
     # mensaje de sistema, por lo que no debe sumarse dos veces al total.
     contenido_sistema = messages[0]["content"]
 
-    caracteres_historial = sum(
-        len(item.get("content", ""))
-        for item in historial
-    )
+    caracteres_historial = sum(len(item.get("content", "")) for item in historial)
 
     caracteres_sistema = len(contenido_sistema)
     caracteres_contexto = len(contexto)
@@ -274,9 +305,7 @@ CONTEXTO:
 
                 # Registra cuánto tarda Ollama en entregar el primer fragmento.
                 if tiempo_primer_fragmento is None:
-                    tiempo_primer_fragmento = (
-                        time.perf_counter() - inicio_generacion
-                    )
+                    tiempo_primer_fragmento = time.perf_counter() - inicio_generacion
 
                 respuesta_completa += contenido
 
@@ -303,14 +332,10 @@ CONTEXTO:
 
         finally:
             # Registra las métricas incluso cuando la generación falla.
-            tiempo_generacion = (
-                time.perf_counter() - inicio_generacion
-            )
+            tiempo_generacion = time.perf_counter() - inicio_generacion
 
             if tiempo_primer_fragmento is not None:
-                primer_fragmento = (
-                    f"{tiempo_primer_fragmento:.2f}s"
-                )
+                primer_fragmento = f"{tiempo_primer_fragmento:.2f}s"
             else:
                 primer_fragmento = "N/D"
 

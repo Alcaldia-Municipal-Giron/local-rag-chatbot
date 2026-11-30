@@ -474,5 +474,113 @@
             "role": "assistant",
             "content": "Lo siento, pero no puedo ayudarte con eso."
         }
+    ],
+    "prueba-fast-api-stream": [
+        {
+            "role": "user",
+            "content": "Hola, ¿Cómo estás?"
+        },
+        {
+            "role": "assistant",
+            "content": "¡Hola! ¿En qué puedo ayudarte?"
+        },
+        {
+            "role": "user",
+            "content": "Hola, ¿Cómo estás?"
+        },
+        {
+            "role": "assistant",
+            "content": "¡Hola! ¿En qué puedo ayudarte?"
+        },
+        {
+            "role": "user",
+            "content": "¿Qué es GAIA?"
+        },
+        {
+            "role": "assistant",
+            "content": "GAIA es el sistema web de la Alcaldía de Girón que permite gestionar digitalmente la información de artistas locales y prestadores de servicios turísticos del municipio."
+        },
+        {
+            "role": "user",
+            "content": "¿Cómo se registra un artista?"
+        },
+        {
+            "role": "assistant",
+            "content": "Para registrarse como Artista, sigue estos pasos:\n\n1. Marca la casilla \"He leído y acepto la autorización de tratamiento de datos personales\" y selecciona \"Aceptar y continuar\".\n2. Elige \"Artista\" en el menú de registro.\n3. Completa los datos personales, disciplina y información adicional.\n4. Crea una cuenta de acceso con un correo y contraseña.\n5. Finalmente, selecciona \"Enviar registro\" para completar el proceso."
+        }
+    ],
+    "auditoria-gaia-20261015": [
+        {
+            "role": "user",
+            "content": "¿Qué es el sistema GAIA?"
+        },
+        {
+            "role": "assistant",
+            "content": "El sistema GAIA es el sistema web de la Alcaldía de Girón que permite gestionar digitalmente la información de artistas locales y prestadores de servicios turísticos del municipio."
+        }
+    ],
+    "9d1d60a1-07d2-4b7e-9c0f-5d33ae7cf54e": [
+        {
+            "role": "user",
+            "content": "Hola, ¿Cómo estás?"
+        },
+        {
+            "role": "assistant",
+            "content": "¡Hola! ¿En qué puedo ayudarte?"
+        },
+        {
+            "role": "user",
+            "content": "Necesito saber, ¿Cómo se reserva una sala?"
+        },
+        {
+            "role": "user",
+            "content": "Necesito saber, ¿Cómo se reserva una sala?"
+        },
+        {
+            "role": "assistant",
+            "content": "Lo siento, pero no tengo información específica sobre cómo se reserva una sala en el contexto proporcionado. El texto no menciona ningún sistema de reserva o proceso para hacerlo. Si necesitas más detalles sobre eso, podrías proporcionar más contexto o preguntas específicas."
+        }
+    ],
+    "9f4e5d3d-4bf2-4468-b8aa-7ec30592b928": [
+        {
+            "role": "user",
+            "content": "¿Cómo se registra un artista en GAIA?"
+        },
+        {
+            "role": "assistant",
+            "content": "Un artista en GAIA se registra siguiendo estos pasos:\n\n1. Accede a la plataforma Gaia en el siguiente enlace: https://appx.giron-santander.gov.co/artistas/\n\n2. En la esquina superior derecha, haz clic en \"Iniciar sesión\".\n\n3. Selecciona la opción \"Artista\".\n\n4. En la página de inicio, haz clic en el botón \"Registrarse\".\n\n5. Lee y acepta la autorización de tratamiento de datos personales.\n\n6. Completa el formulario de registro con tus datos personales y la información de tu artista.\n\n7. Selecciona las modalidades artísticas que practicas.\n\n8. Sube una fotografía de perfil.\n\n9. Haz clic en \"Enviar registro\".\n\n10. Tu registro se enviará y quedará en estado \"Pendiente\" de aprobación.\n\n11. Recibirás un correo electrónico con un enlace para verificar tu registro.\n\n12. Haz clic en el enlace y sigue las instrucciones para completar el proceso de verificación.\n\n13. Una vez aprobado, podrás acceder a tu panel administrativo y gestionar tus registros."
+        },
+        {
+            "role": "user",
+            "content": "¿Qué datos personales debe proporcionar un artista durante el registro?"
+        },
+        {
+            "role": "assistant",
+            "content": "Un artista debe proporcionar los siguientes datos personales durante el registro en GAIA:\n\n1. Nombres y apellidos\n2. Tipo y número de documento (Cédula de ciudadanía, Tarjeta de identidad, Cédula de extranjería, Pasaporte, Registro civil, NIT, Permiso especial de permanencia)\n3. Número de documento (corresponde al tipo de documento seleccionado)\n4. Correo electrónico\n5. Celular\n6. Departamento\n7. Municipio de residencia\n8. Dirección\n9. Barrio / Vereda\n10. Foto de perfil (tipo documento de identidad o fotografía reciente)\n\nAdemás, el artista debe seleccionar las modalidades artísticas que practica y proporcionar información adicional sobre su situación laboral y de seguridad social, si tiene una empresa, y los enlaces a sus redes sociales o plataformas."
+        },
+        {
+            "role": "user",
+            "content": "¿Cómo se registra un prestador de servicios turísticos?"
+        },
+        {
+            "role": "assistant",
+            "content": "Un prestador de servicios turísticos se registra siguiendo estos pasos:\n\n1. Accede a la plataforma Gaia en el siguiente enlace: https://appx.giron-santander.gov.co/artistas/\n\n2. En la esquina superior derecha, haz clic en \"Iniciar sesión\".\n\n3. Selecciona la opción \"Prestador de servicios turísticos\".\n\n4. En la página de inicio, haz clic en el botón \"Registrarse\".\n\n5. Lee y acepta la autorización de tratamiento de datos personales.\n\n6. Completa el formulario de registro con tus datos personales y la información del prestador de servicios turísticos.\n\n7. Selecciona la opción \"Prestador de servicios turísticos\".\n\n8. Sube una fotografía de perfil.\n\n9. Haz clic en \"Enviar registro\".\n\n10. Tu registro se enviará y quedará en estado \"Pendiente\" de aprobación.\n\n11. Recibirás un correo electrónico con un enlace para verificar tu registro.\n\n12. Haz clic en el enlace y sigue las instrucciones para completar el proceso de verificación.\n\n13. Una vez aprobado, podrás acceder a tu panel administrativo y gestionar tus registros."
+        },
+        {
+            "role": "user",
+            "content": "¿Qué puede hacer un funcionario dentro de GAIA?"
+        },
+        {
+            "role": "assistant",
+            "content": "Un funcionario dentro de GAIA puede realizar las siguientes acciones:\n\n1. Consultar y gestionar los registros de artistas y de prestadores turísticos.\n2. Buscar y filtrar información.\n3. Aprobar, rechazar o revisar registros.\n4. Consultar estadísticas del sistema.\n5. Descargar información en PDF o Excel.\n6. Consultar el directorio público de artistas y sitios turísticos.\n7. Crear una cuenta (registro).\n8. Iniciar sesión.\n9. Recuperar la contraseña.\n10. Cerrar sesión.\n\nEstas son las acciones principales que pueden realizar los funcionarios dentro de GAIA."
+        },
+        {
+            "role": "user",
+            "content": "Quiero cambiar mi contraseña."
+        },
+        {
+            "role": "assistant",
+            "content": "Para cambiar tu contraseña en GAIA, sigue estos pasos:\n\n1. Inicia sesión en la plataforma GAIA.\n\n2. En la esquina superior derecha, haz clic en \"Mi Perfil\".\n\n3. En la página de perfil, haz clic en \"Editar perfil\".\n\n4. En la sección de \"Contraseña\", haz clic en \"Cambiar contraseña\".\n\n5. Ingresa tu nueva contraseña (mínimo 8 caracteres) y confírmala.\n\n6. Haz clic en \"Guardar cambios\".\n\n7. Una vez que la contraseña se haya actualizado correctamente, el sistema mostrará el mensaje \"Contraseña actualizada\".\n\n8. Ahora puedes iniciar sesión con tu nueva contraseña.\n\nRecuerda que la nueva contraseña debe cumplir con los requisitos mínimos de seguridad establecidos en la plataforma GAIA."
+        }
     ]
 }
