@@ -48,5 +48,6 @@ def get_connection():
 
         raise DatabaseConnectionError(
             "La base de datos PostgreSQL no está disponible. "
-            "Encienda el contenedor de PostgreSQL e inténtelo nuevamente."
+            "Revise que el servicio PostgreSQL esté iniciado y que las "
+            "variables de conexión sean correctas."
         ) from e

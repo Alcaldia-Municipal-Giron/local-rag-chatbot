@@ -72,5 +72,159 @@
             "role": "assistant",
             "content": "El módulo Artistas y el Panel son dos componentes diferentes en el sistema Gaia Administrativo:\n\n1. Módulo Artistas:\n   - Es un apartado específico del Panel de administración.\n   - Permite gestionar y administrar registros de artistas.\n   - Incluye funciones para crear, editar, buscar y filtrar registros de artistas.\n   - Proporciona opciones para ver la ficha técnica de un artista y exportar información en formato PDF o Excel.\n\n2. Panel:\n   - Es la interfaz principal del sistema Gaia Administrativo.\n   - Permite al usuario gestionar y administrar registros tanto de artistas como de prestadores turísticos.\n   - Incluye funciones para buscar, filtrar y gestionar registros de artistas y turismo.\n   - Proporciona opciones para ver la ficha técnica de un artista y exportar información en formato PDF o Excel.\n\nEn resumen, el módulo Artistas es una sección específica dentro del Panel de administración, mientras que el Panel es la interfaz principal que permite al usuario gestionar registros de artistas y turismo de manera general."
         }
+    ],
+    "0d52ce11-a941-4089-8cbe-4aa60a8f7c99": [
+        {
+            "role": "user",
+            "content": "¿Cómo puedo iniciar sesión?"
+        },
+        {
+            "role": "assistant",
+            "content": "Encontré información relacionada en: Plataforma de GAIA, Plataforma de Kronos, Plataforma de Randomix. ¿A cuál plataforma o documento te refieres?",
+            "pending_query": "¿Cómo puedo iniciar sesión?"
+        }
+    ],
+    "ba5f639c-5729-47b2-8c62-a29f393680ea": [
+        {
+            "role": "user",
+            "content": "¿Qué hago si me sale un error 404?"
+        },
+        {
+            "role": "assistant",
+            "content": "Encontré información relacionada en: Plataforma de Randomix, Plataforma de Kronos, Plataforma de GAIA. ¿A cuál plataforma o documento te refieres?",
+            "pending_query": "¿Qué hago si me sale un error 404?"
+        },
+        {
+            "role": "user",
+            "content": "Plataforma de Kronos"
+        },
+        {
+            "role": "assistant",
+            "content": "Si te sale un error 404 en la plataforma de Kronos, significa que la página o el enlace al que intentas acceder no existe o ha cambiado de dirección. Aquí tienes los pasos para resolver este problema:\n\n1. **Verifica la URL**: Asegúrate de que la URL que estás intentando acceder es correcta. Revisa la ortografía y asegúrate de que no haya errores ortográficos o tildes mal escritas.\n\n2. **Regresa al menú principal**: Si estás en una página específica, intenta regresar al menú principal de Kronos. Puedes hacerlo clicando en el icono de la flecha hacia arriba en la esquina superior izquierda de la pantalla.\n\n3. **Revisa el enlace**: Si estás navegando desde otra página, asegúrate de que el enlace que estás usando es el correcto. Si el enlace es parte de un formulario o un enlace interno, verifica que estás ingresando el enlace correcto.\n\n4. **Actualiza tu navegador**: Si el error persiste, intenta actualizar tu navegador web. Puedes hacerlo haciendo clic en el icono de la flecha hacia arriba en la esquina superior derecha de la pantalla y seleccionando \"Actualizar\".\n\n5. **Contacta al soporte**: Si el error persiste después de intentar los pasos anteriores, contacta al canal oficial de soporte de Kronos. Puedes hacerlo en el menú de usuario, en la esquina superior derecha de la pantalla, seleccionando \"Contacto y soporte\". Aquí encontrarás la información necesaria para comunicarte con el soporte técnico.\n\nRecuerda que el canal oficial de soporte de Kronos es el mejor lugar para obtener asistencia en caso de problemas."
+        }
+    ],
+    "dfaa4858-c377-4d8e-9509-d4586e789a20": [
+        {
+            "role": "user",
+            "content": "¿Qué ley aplica a los datos personales?"
+        },
+        {
+            "role": "assistant",
+            "content": "La Ley 1581 de 2012 y demás normas de protección de datos aplicables a la entidad."
+        },
+        {
+            "role": "user",
+            "content": "Soy funcionario, ¿entro por \"Artista\" o por \"Turismo\"?"
+        },
+        {
+            "role": "assistant",
+            "content": "Como funcionario, puede ingresar tanto por la opción \"Artista\" como por \"Turismo\": ambas usan la misma cuenta y llevan al mismo panel administrativo."
+        }
+    ],
+    "4d7b2127-ef00-4928-88f7-29bb3be86902": [
+        {
+            "role": "user",
+            "content": "¿Cómo puedo iniciar sesión?"
+        },
+        {
+            "role": "user",
+            "content": "¿Cómo puedo iniciar sesión?"
+        },
+        {
+            "role": "assistant",
+            "content": "Encontré información relacionada en: Plataforma de GAIA, Plataforma de Kronos, Plataforma de Randomix. ¿A cuál plataforma o documento te refieres?",
+            "pending_query": "¿Cómo puedo iniciar sesión?"
+        },
+        {
+            "role": "user",
+            "content": "Plataforma de GAIA"
+        },
+        {
+            "role": "assistant",
+            "content": "Para iniciar sesión en la plataforma GAIA, siga estos pasos:\n\n1. Abra su navegador web.\n2. Vaya a la dirección: https://appx.giron-santander.gov.co/artistas/\n3. En la esquina superior derecha de la pantalla, haga clic en \"Iniciar sesión\".\n4. Seleccione la opción \"Artista\" o \"Turismo\" según sea necesario.\n5. Escriba su correo electrónico y contraseña.\n6. Haga clic en \"Iniciar sesión\"."
+        }
+    ],
+    "d96fa7f4-6926-479a-b361-a9458ef72243": [
+        {
+            "role": "user",
+            "content": "Hola"
+        },
+        {
+            "role": "assistant",
+            "content": "¡Hola! ¿En qué puedo ayudarte?"
+        }
+    ],
+    "1a914a7d-3396-4f54-88cd-e8d0da6718f6": [
+        {
+            "role": "user",
+            "content": "¿Cómo puedo iniciar sesión?"
+        },
+        {
+            "role": "assistant",
+            "content": "Encontré información relacionada en: Plataforma de GAIA, Plataforma de Kronos, Plataforma de Randomix. ¿A cuál plataforma o documento te refieres?",
+            "pending_query": "¿Cómo puedo iniciar sesión?"
+        },
+        {
+            "role": "user",
+            "content": "Plataforma de Randomix"
+        },
+        {
+            "role": "assistant",
+            "content": "Para iniciar sesión en la plataforma de Randomix, sigue estos pasos:\n\n1. Abre el navegador web.\n2. Ingrese la dirección de Randomix que te proporcionó la entidad.\n3. Escriba su nombre de usuario y contraseña en los campos de acceso.\n4. Seleccione la opción para iniciar sesión.\n5. Si el acceso es correcto, utilice las opciones disponibles en la pantalla principal."
+        }
+    ],
+    "fd1e26a1-1410-4d42-85e1-4118d420d57f": [
+        {
+            "role": "user",
+            "content": "Hola"
+        },
+        {
+            "role": "assistant",
+            "content": "¡Hola! ¿En qué puedo ayudarte?"
+        },
+        {
+            "role": "user",
+            "content": "¿Tienes alguna información sobre Informe de seguimiento?"
+        },
+        {
+            "role": "assistant",
+            "content": "Sí, el CONTEXTO proporciona información sobre un Informe de Seguimiento Practica Profesional de Manuel Felipe Parrá Velandia, realizado por la Alcaldía de Girón y las Unidades Tecnológicas de Santander. El informe se centra en la realización de aplicativos web que beneficien a los funcionarios y la comunidad, así como la elaboración de manuales de usuario para estas aplicaciones."
+        }
+    ],
+    "93631d67-bc69-4b25-ba62-2257a3131f9c": [
+        {
+            "role": "user",
+            "content": "Hola"
+        },
+        {
+            "role": "assistant",
+            "content": "¡Hola! ¿En qué puedo ayudarte?"
+        },
+        {
+            "role": "user",
+            "content": "¿Me puedes decir cuantos estudiantes fueron beneficiados en el transporte?"
+        },
+        {
+            "role": "assistant",
+            "content": "Según el CONTEXTO, se seleccionaron 166 estudiantes beneficiados en el transporte escolar."
+        }
+    ],
+    "93f6fc59-b5f9-4844-8292-3a18be038de1": [
+        {
+            "role": "user",
+            "content": "¿Me puedes decir cuantos estudiantes víctimas del conflicto armado fueron beneficiados sobre los Uniformes Escolares?"
+        },
+        {
+            "role": "assistant",
+            "content": "Según la información disponible, los beneficiarios seleccionados para el componente de Uniformes Escolares fueron 75 estudiantes víctimas del conflicto armado."
+        },
+        {
+            "role": "user",
+            "content": "Muchas gracias"
+        },
+        {
+            "role": "assistant",
+            "content": "¡Con gusto! ¿En qué más puedo ayudarte?"
+        }
     ]
 }

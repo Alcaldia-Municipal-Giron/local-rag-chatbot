@@ -146,5 +146,165 @@
             "role": "assistant",
             "content": "Para orientarte mejor, dime a qué plataforma o documento te refieres y qué necesitas saber o hacer."
         }
+    ],
+    "ba5f639c-5729-47b2-8c62-a29f393680ea": [
+        {
+            "role": "user",
+            "content": "¿Cómo puedo iniciar sesión?"
+        },
+        {
+            "role": "assistant",
+            "content": "Encontré información relacionada en: Plataforma de GAIA, Plataforma de Kronos, Plataforma de Randomix. ¿A cuál plataforma o documento te refieres?",
+            "pending_query": "¿Cómo puedo iniciar sesión?"
+        },
+        {
+            "role": "user",
+            "content": "Plataforma de Randomix"
+        },
+        {
+            "role": "assistant",
+            "content": "Para iniciar sesión en la plataforma de Randomix, sigue estos pasos:\n\n1. Abre el navegador web.\n2. Ingrese la dirección de Randomix que te proporcionó la entidad.\n3. Escriba su nombre de usuario y contraseña en los campos de acceso.\n4. Seleccione la opción para iniciar sesión.\n5. Si el acceso es correcto, utilice las opciones disponibles en la pantalla principal."
+        },
+        {
+            "role": "user",
+            "content": "¿Cómo puedo cambiar mi contraseña?"
+        },
+        {
+            "role": "assistant",
+            "content": "Encontré información relacionada en: Plataforma de GAIA, Plataforma de Kronos. ¿A cuál plataforma o documento te refieres?",
+            "pending_query": "¿Cómo puedo cambiar mi contraseña?"
+        },
+        {
+            "role": "user",
+            "content": "Plataforma de GAIA"
+        },
+        {
+            "role": "assistant",
+            "content": "Los documentos de Plataforma de GAIA explican cómo recuperar una contraseña olvidada. ¿La olvidaste o quieres cambiarla mientras aún puedes iniciar sesión?",
+            "pending_query": "¿Cómo puedo cambiar mi contraseña? Plataforma de GAIA"
+        },
+        {
+            "role": "user",
+            "content": "La olvidé"
+        },
+        {
+            "role": "assistant",
+            "content": "Según «Manual Usuario Gaia Administrativo v2», el documento indica:\n\n3.2 Recuperar la contraseña\nSi olvidó su contraseña, siga estos pasos:\nEn la página de inicio de sesión, haga clic en \"¿Olvidaste tu contraseña?\".\nEscriba el correo electrónico de su cuenta y haga clic en \"Enviar enlace de recuperación\".\nRevise su correo (y la carpeta de Spam, por si acaso). Copie el código que recibió.\nIngrese ese código en la página a la que fue redirigido.\nEscriba su nueva contraseña (mínimo 8 caracteres) y repítala en \"Confirmar contraseña\".\nCuando vea el mensaje \"Contraseña actualizada\", ya puede iniciar sesión con la nueva contraseña."
+        },
+        {
+            "role": "user",
+            "content": "Mi Excel A tiene un documento repetido y no aparece en Excel B. ¿Se elimina?"
+        },
+        {
+            "role": "assistant",
+            "content": "Sí, se elimina. La regla de comparación elimina las filas cuyo documento aparece en Excel B y conserva duplicados internos de Excel A cuando no aparecen en Excel B."
+        },
+        {
+            "role": "user",
+            "content": "¿Puedo descargar información en PDF o Excel?"
+        },
+        {
+            "role": "assistant",
+            "content": "Encontré información relacionada en: Plataforma de Randomix, Plataforma de GAIA. ¿A cuál plataforma o documento te refieres?",
+            "pending_query": "¿Puedo descargar información en PDF o Excel?"
+        },
+        {
+            "role": "user",
+            "content": "Plataforma de GAIA"
+        },
+        {
+            "role": "assistant",
+            "content": "Sí, puedes descargar información en PDF o Excel en la plataforma GAIA."
+        },
+        {
+            "role": "user",
+            "content": "¿El sistema cierra la sesión automáticamente por inactividad?"
+        },
+        {
+            "role": "assistant",
+            "content": "Sí, el sistema cierra automáticamente la sesión por inactividad después de 15 minutos."
+        },
+        {
+            "role": "user",
+            "content": "¿Cómo obtengo una cuenta?"
+        },
+        {
+            "role": "assistant",
+            "content": "Encontré información relacionada en: Plataforma de Kronos, Plataforma de GAIA, Plataforma de Randomix. ¿A cuál plataforma o documento te refieres?",
+            "pending_query": "¿Cómo obtengo una cuenta?"
+        },
+        {
+            "role": "user",
+            "content": "Plataforma de Kronos"
+        },
+        {
+            "role": "assistant",
+            "content": "Para obtener una cuenta en Kronos, sigue estos pasos:\n\n1. Abre un navegador web compatible.\n2. Navega a la URL: https://appx.giron.santander.gov.co/kronos\n3. En la pantalla de inicio de sesión, selecciona \"Crear cuenta nueva\".\n4. Completa los datos personales (tipo y número de documento, nombres, apellidos) y de oficina (secretaría, dependencia, cargo y subcargo).\n5. Ingresa tu correo institucional y una contraseña, luego confirma el registro.\n6. Si los datos son válidos, la cuenta se crea y puedes iniciar sesión de inmediato.\n\nNota: El correo debe pertenecer al dominio @giron-santander.gov.co; si no, el sistema mostrará \"Solo se permiten correos institucionales (@giron-santander.gov.co).\""
+        },
+        {
+            "role": "user",
+            "content": "¿Cuántos roles tiene el sistema y cuáles son?"
+        },
+        {
+            "role": "assistant",
+            "content": "El sistema tiene 5 roles:\n\n1. Funcionario\n2. Artista\n3. Turismo\n4. Consulta\n5. Panel"
+        }
+    ],
+    "dfaa4858-c377-4d8e-9509-d4586e789a20": [
+        {
+            "role": "user",
+            "content": "¿Qué hago si me sale un error 404?"
+        },
+        {
+            "role": "assistant",
+            "content": "Encontré información relacionada en: Plataforma de Randomix, Plataforma de Kronos, Plataforma de GAIA. ¿A cuál plataforma o documento te refieres?",
+            "pending_query": "¿Qué hago si me sale un error 404?"
+        },
+        {
+            "role": "user",
+            "content": "Plataforma de Randomix"
+        },
+        {
+            "role": "assistant",
+            "content": "Si te sale un error 404 en la plataforma de Randomix, significa que la página que estás intentando acceder no se encuentra en el servidor. Aquí te dejo los pasos que puedes seguir para resolver este problema:\n\n1. Verifica la dirección de la página: Asegúrate de que estás ingresando la dirección correcta. Puedes copiar y pegar la dirección de la página en tu navegador para asegurarte de que no haya errores de ortografía.\n\n2. Revisa la URL: Si estás accediendo a una página específica, asegúrate de que la URL esté bien formada. Puedes copiar y pegar la URL en tu navegador para asegurarte de que no haya errores de ortografía.\n\n3. Actualiza tu navegador: Si estás usando un navegador antiguo o obsoleto, puedes que estés teniendo problemas con la página. Intenta actualizar tu navegador a la versión más reciente.\n\n4. Reinicia tu navegador: Si estás usando un navegador que está teniendo problemas, puedes que estés teniendo problemas con la página. Intenta reiniciar tu navegador.\n\n5. Comprueba la conexión a Internet: Si estás teniendo problemas con la conexión a Internet, puedes que estés teniendo problemas con la página. Intenta reiniciar tu conexión a Internet.\n\n6. Contacta al soporte: Si estás siguiendo todos los pasos anteriores y el problema persiste, puedes que estés teniendo problemas con la página. En ese caso, puedes contactar al soporte de Randomix para obtener ayuda.\n\nRecuerda que si estás siguiendo todos los pasos anteriores y el problema persiste, puedes que estés teniendo problemas con la página. En ese caso, puedes contactar al soporte de Randomix para obtener ayuda."
+        },
+        {
+            "role": "user",
+            "content": "¿Cuál es el tamaño máximo de archivo?"
+        },
+        {
+            "role": "assistant",
+            "content": "El tamaño máximo de archivo que se puede cargar es de 20 MB."
+        }
+    ],
+    "4d7b2127-ef00-4928-88f7-29bb3be86902": [
+        {
+            "role": "user",
+            "content": "Hola"
+        },
+        {
+            "role": "assistant",
+            "content": "¡Hola! ¿En qué puedo ayudarte?"
+        }
+    ],
+    "1a914a7d-3396-4f54-88cd-e8d0da6718f6": [
+        {
+            "role": "user",
+            "content": "Hola"
+        },
+        {
+            "role": "assistant",
+            "content": "¡Hola! ¿En qué puedo ayudarte?"
+        }
+    ],
+    "93f6fc59-b5f9-4844-8292-3a18be038de1": [
+        {
+            "role": "user",
+            "content": "Buenos días"
+        },
+        {
+            "role": "assistant",
+            "content": "¡Hola! ¿En qué puedo ayudarte?"
+        }
     ]
 }
