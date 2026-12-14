@@ -1,4 +1,4 @@
-from fastapi import APIRouter, File, Form, HTTPException, UploadFile
+from fastapi import APIRouter, Depends, File, Form, HTTPException, UploadFile
 
 import hashlib
 import json
@@ -8,6 +8,7 @@ from pathlib import Path
 
 
 from app.rag.document_processor import process_document
+from app.auth.dependencies import require_roles
 
 from app.rag.vector_store import (
     save_document_with_chunks,
@@ -306,6 +307,7 @@ def get_available_filename(filename):
 async def upload_document(
     file: UploadFile = File(...),
     source_label: str | None = Form(None),
+    _user: dict = Depends(require_roles("admin", "uploader")),
 ):
     if source_label is not None:
         source_label = source_label.strip()

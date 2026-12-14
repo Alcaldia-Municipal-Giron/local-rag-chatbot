@@ -126,7 +126,23 @@ ollama pull qwen2.5-coder:3b-instruct
 
 Si Ollama no está en ejecución, inicia **ollama serve** en otra terminal y déjala abierta.
 
-### 7. Inicia y prueba la API
+### 7. Activa la autenticación
+
+Ejecuta el esquema de usuarios y sesiones en la misma base **local_rag**. Este archivo no modifica **documents** ni **chunks**:
+
+~~~powershell
+& "C:\Program Files\PostgreSQL\17\bin\psql.exe" -h 127.0.0.1 -p 5432 -U rag_user -d local_rag -f auth.sql
+~~~
+
+Crea el primer administrador. El comando pide la contraseña dos veces sin mostrarla ni guardarla en el historial de la terminal:
+
+~~~powershell
+.\.venv\Scripts\python.exe -m app.auth.bootstrap_admin --username admin
+~~~
+
+Usa una contraseña propia de **12 a 128 caracteres**. Si ya existe un administrador, no repitas este paso: un admin puede registrar nuevos usuarios desde **POST /auth/users**. Los roles disponibles son **admin** (documentación, usuarios y carga) y **uploader** (solo carga).
+
+### 8. Inicia y prueba la API
 
 Desde la carpeta del proyecto:
 
@@ -137,9 +153,10 @@ Desde la carpeta del proyecto:
 La primera ejecución puede tardar porque descarga el modelo de embeddings **BAAI/bge-m3**. Cuando el servidor termine de iniciar:
 
 1. Abre **http://127.0.0.1:8000/health**; debe mostrar **{"status":"ok"}**.
-2. Abre **http://127.0.0.1:8000/docs** para usar la documentación interactiva.
-3. Para una prueba rápida, crea en el Escritorio un archivo **prueba.txt** con la frase «La actividad de prueba benefició a 12 estudiantes». En **POST /documents/upload**, pulsa **Try it out**, selecciona ese archivo y luego **Execute**. Puedes indicar **source_label** para identificar la plataforma o fuente. La respuesta debe incluir **saved: true** y **chunks_processed** mayor que cero.
-4. En **POST /chat**, usa un identificador de sesión y pregunta por ese dato:
+2. Abre **http://127.0.0.1:8000/docs/login** e inicia sesión como administrador para abrir la documentación. **/docs**, **/redoc** y **/openapi.json** no muestran su contenido sin esa sesión.
+3. En Swagger, ejecuta **POST /auth/login** con el mismo usuario y contraseña. Copia el valor **access_token**, pulsa **Authorize** y pega solo el token. Esto habilita los endpoints administrativos en Swagger.
+4. Para una prueba rápida, crea en el Escritorio un archivo **prueba.txt** con la frase «La actividad de prueba benefició a 12 estudiantes». En **POST /documents/upload**, pulsa **Try it out**, selecciona ese archivo y luego **Execute**. Puedes indicar **source_label** para identificar la plataforma o fuente. La respuesta debe incluir **saved: true** y **chunks_processed** mayor que cero.
+5. En **POST /chat**, usa un identificador de sesión y pregunta por ese dato:
 
 ~~~json
 {
@@ -165,9 +182,19 @@ LIMIT 5;
 - Extracción de texto, división en fragmentos y embeddings **BGE-M3** de **1024 dimensiones**.
 - Almacenamiento y búsqueda vectorial en **PostgreSQL 17 + pgvector**.
 - Chat RAG con Ollama, respuestas progresivas, historial y preguntas de aclaración cuando hay varias fuentes o falta información.
-- Una API con **/health**, **/health/embedding**, **/documents/upload** y **/chat**.
+- API pública para salud y chat; carga de documentos y documentación protegidas por usuarios y roles.
+- Contraseñas Argon2id, límite de intentos de login, tokens con expiración, renovación con rotación y cierre de sesión.
 
 Los archivos originales y las etiquetas de fuente se guardan en **data/**; los fragmentos y embeddings, en PostgreSQL. Los documentos aportan información al chat, pero no entrenan el modelo.
+
+## Uso de las cuentas
+
+- **POST /auth/login** entrega un token de acceso de **15 minutos** y uno de renovación de **7 días**. Para cargar documentos desde la interfaz web separada, esta debe enviar **Authorization: Bearer <access_token>**. Hasta que la interfaz incorpore el login, su carga de archivos recibirá **401**; el chat público sigue funcionando.
+- **POST /auth/refresh** recibe **refresh_token** y entrega dos tokens nuevos. Los anteriores dejan de funcionar; una sesión no puede renovarse más allá de **30 días** desde su creación. **POST /auth/logout** revoca la sesión usando el token de acceso en **Authorization** o el token de renovación en el cuerpo.
+- **GET /auth/me** muestra la cuenta activa. Solo un **admin** puede usar **POST /auth/users** y **PATCH /auth/users/{user_id}/active** para crear o desactivar cuentas. Desactivar una cuenta revoca sus sesiones.
+- No hay registro público. El primer administrador se crea con el comando del paso 7. Las contraseñas no se guardan en texto plano; los tokens solo se guardan como hashes en PostgreSQL.
+
+No pongas tokens en URL, código ni logs. En un servidor, publica la API únicamente mediante **HTTPS**. Si usas el PostgreSQL del **compose.yaml** anterior, configura el puerto **5433** en **.env** y ejecuta **auth.sql** también en esa base; las mismas rutas de autenticación funcionan.
 
 ## Límites actuales
 

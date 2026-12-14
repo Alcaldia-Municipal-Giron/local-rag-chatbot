@@ -6,3 +6,4 @@ pypdf
 python-docx
 sentence-transformers
 psycopg[binary]
+argon2-cffi
